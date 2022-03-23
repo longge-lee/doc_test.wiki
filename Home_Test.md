@@ -103,8 +103,8 @@ GPU:
 
 Governor: simple_ondemand, performance, powersave
 
-![C:\\Users\\Tooz_Hsu\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Word\\Screenshot_20220303-041555.png](media/image6.png){width="5.755905511811024in"
-height="3.236220472440945in"}![](media/image7.png)
+![6](https://user-images.githubusercontent.com/51226852/159637718-b2077846-f61f-4d1e-9547-5494476fddb2.png)
+![7](https://user-images.githubusercontent.com/51226852/159637728-4b89c071-fa88-48f7-bf1f-c80ba6f91498.png)
 
 > *Note: Changes will not take effect immediately, please reboot the
 > board each time after changes are made.*
@@ -115,17 +115,12 @@ height="3.236220472440945in"}![](media/image7.png)
 *Select an image (size limit: 233k pixels / 700KB), click "Change
 image", and click "Apply".*
 
-![](media/image8.png)
-
-![C:\\Users\\Tooz_Hsu\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Word\\Screenshot_20220303-034653.png](media/image9.png)
-{width="5.7625in"
-height="3.2375in"}
+![8](https://user-images.githubusercontent.com/51226852/159638114-2e8d8b1a-80f6-438b-8d67-54ec7344987c.png)
+![9](https://user-images.githubusercontent.com/51226852/159638133-8069fc58-e80b-495c-924c-a3b6671df4e9.png)
 
 *Reboot to make the change take effect.*
 
-![C:\\Users\\Tooz_Hsu\\Pictures\\Camera
-Roll\\WIN_20220309_14_24_01_Pro.jpg](media/image10.jpeg){width="5.751968503937008in"
-height="3.236220472440945in"}
+![10](https://user-images.githubusercontent.com/51226852/159637967-6b4ec2d6-db7e-404a-8ffe-9e6dc4a39fd3.png)
 
 *The boot image change stays even when the board is reset to factory
 settings. Please wipe and re-flash the OS image to change boot logo back
