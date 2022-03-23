@@ -1,4 +1,4 @@
-# **Tinker Config**
+# **Tinker Config Application**
 
 ## **Introduction**
 
@@ -6,6 +6,7 @@ Tinker Config is an Android-based application that offers flexibility
 and an easy way to configure I/O interfaces on 40pin header, DSI/CSI
 connectors as well as Linux kernel Devicetree overlays while using
 Tinker Board 2S.
+
 ![1](https://user-images.githubusercontent.com/51226852/159633579-886fcfa4-9a02-47a4-bbcb-6f727fcd23fa.png)
 
 ## **Prerequisites**
@@ -18,6 +19,7 @@ on Github.
 Optional: hardware accessories such as LED modules, monitors ... etc.
 
 Tinker Config is built-in and can be found in the app list.
+
 ![2](https://user-images.githubusercontent.com/51226852/159636550-31791e18-bd2d-4690-b3a4-d781a1a182d6.png)
 
 ## **Features**
