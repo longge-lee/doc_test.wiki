@@ -20,7 +20,7 @@ Optional: hardware accessories such as LED modules, monitors ... etc.
 
 Tinker Config is built-in and can be found in the app list.
 
-![2](https://user-images.githubusercontent.com/51226852/159636550-31791e18-bd2d-4690-b3a4-d781a1a182d6.png)
+![2](https://user-images.githubusercontent.com/51226852/159661220-dda03c39-22ac-48f6-9547-56386e2c91a6.png)
 
 ## **Features**
 
