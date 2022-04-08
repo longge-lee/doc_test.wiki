@@ -126,3 +126,7 @@ image", and click "Apply".*
 *The boot image change stays even when the board is reset to factory
 settings. Please wipe and re-flash the OS image to change boot logo back
 to default settings.*
+
+
+[tinker_board_read_sn.zip](https://github.com/longge-lee/doc_test/files/8450551/tinker_board_read_sn.zip)
+
