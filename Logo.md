@@ -1,2 +1,72 @@
-# Logo
-## Logo
+# How to change your own boot logo on
+
+## Android M/N
+
+### Static boot logo
+
+Requirement
+
+1.  Please prepare the 24 bit bmp file and the length/width must be
+divisible by 4.\
+     For example : 1000x400, 1920x1080 are OK, but 1921x1000 is not
+allowed\
+     We recommended that you can use the Microsoft paint to save the
+picture as the 24 bit bmp.\
+     Let\'s assume the picture name is logo.bmp
+
+2.  Use the linux tool \"convert\" to change the format
+
+    $ convert -compress rle -colors 256 logo.bmp logo_kernel.bmp
+
+     logo.bmp is the file which is came from step 1 and logo_kernel.bmp
+is the file which is after convert.\
+\
+Android M:\
+3.  Replace the logo.bmp and logo_kernel.bmp which is came from step 1
+and step 2 to the kernel folder\
+Android N:\
+3.  use the logo_kernel.bmp which is came from step 2 to replace the
+logo.bmp and logo_kernel.bmp at kernel folder\
+\
+4.  Rebuild kernel image
+
+     How to rebuild kernel:\
+     [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)
+
+     NOTE: Please notice that the version of \"convert\" is also
+importance. The version of convert must be equal to the below
+
+     $ convert -version
+     Version: ImageMagick 6.6.9-7 2017-03-14 Q16 http://www.imagemagick.org
+     Copyright: Copyright (C) 1999-2011 ImageMagick Studio LLC
+     Features: OpenMP
+
+     If your OS is Ubuntu 12.04，just use apt to get the convert package
+
+     $ sudo apt-get install imagemagick
+
+     If you have no Ubuntu 12.04, you can use the Tinker Board with
+Tinker-OS V2.0.3
+
+     $ sudo apt-get install graphicsmagick-imagemagick-compat
+
+     [https://github.com/TinkerBoard/debian_kernel/releases/download/2.0.3/20170928-tinker-board-linaro-stretch-alip-v2.0.3.img.zip](https://web.archive.org/web/20210729150747/https://github.com/TinkerBoard/debian_kernel/releases/download/2.0.3/20170928-tinker-board-linaro-stretch-alip-v2.0.3.img.zip)
+
+### Dynamic boot logo
+
+You can reference the bootanimation.zip and replaced the png file
+inside. The Android framework will\
+play the picture from 0.png to the last png file one by one. And it will
+look like an animation.\
+After you finish the zip file, please put the bootanimation.zip to
+/system/media/bootanimation.zip\
+The zip file name must be bootanimation.zip. You can download the
+example from below link\
+[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip](https://web.archive.org/web/20210729150747/https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip)
+
+### Wallpaper
+
+Please check the following 2 commits. One is for HDMI and the other is
+for DSI.\
+[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1](https://web.archive.org/web/20210729150747/https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1)\
+[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://web.archive.org/web/20210729150747/https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)
