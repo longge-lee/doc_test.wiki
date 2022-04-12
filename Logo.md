@@ -1,3 +1,5 @@
+**This instruction is for Tinker Board on Debian OS**
+
 **This instruction is for Tinker Board on Android OS (Android M/N)**
 
 #### Static boot logo
@@ -21,9 +23,9 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
 
 4. Rebuild kernel image
     How to rebuild kernel:\
-    [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)
-
-   **NOTE:** Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below
+    [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)\
+\
+    **NOTE:** Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below
 
     ```
     $ convert -version
@@ -39,8 +41,6 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
     ```
     $ sudo apt-get install graphicsmagick-imagemagick-compat
     ```
-    [https://github.com/TinkerBoard/debian_kernel/releases/download/2.0.3/20170928-tinker-board-linaro-stretch-alip-v2.0.3.img.zip](https://github.com/TinkerBoard/debian_kernel/releases/download/2.0.3/20170928-tinker-board-linaro-stretch-alip-v2.0.3.img.zip)
-
 #### Dynamic boot logo
 
 You can reference the bootanimation.zip and replaced the png file
