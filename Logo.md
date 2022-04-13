@@ -1,39 +1,38 @@
 **This instruction is for Tinker Board on Debian OS**
 
-Download
-
-Kernel Code
-````
-$ git clone https://github.com/TinkerBoard/debian_kernel.git
-````  
-GCC  
-````
-$ wget http://releases.linaro.org/components/toolchain/binaries/6.3-2017.05/aarch64-linux-gnu/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz
-$ tar Jxvf gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz -C ~
-````
+Download 
+> Kernel Code 
+> ````
+> $ git clone https://github.com/TinkerBoard/debian_kernel.git
+> ````    
+> GCC  
+> ````
+> $ wget http://releases.linaro.org/components/toolchain/binaries/6.3-2017.05/aarch64-linux-gnu/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz
+> $ tar Jxvf gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz -C ~
+> ````
 Tinker Board logo: /kernel/logo.bmp
 
-Execute in PC
-````
-$ git clone https://github.com/TinkerBoard/debian_kernel.git
-$ cd debian_kernel
-$ git checkout -b tinker_board-debian-3.0.11
-$ cd debian_kernel
-$ make ARCH=arm tinker_board_defconfig
-$ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img -j48
-$ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img modules -j48
-````
-compile finish，copy debian-kernel/zboot.img to tinker board
-````
-$ sudo dd if=zboot.img of=/dev/mmcblk1p4
-$ sudo reboot
-````
+Execute instructions as follows on PC
+> ````
+> $ git clone https://github.com/TinkerBoard/debian_kernel.git
+> $ cd debian_kernel
+> $ git checkout -b tinker_board-debian-3.0.11
+> $ cd debian_kernel
+> $ make ARCH=arm tinker_board_defconfig
+> $ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img -j48
+> $ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img modules -j48
+> ````
+When compilation has finished, copy "debian-kernel/zboot.img" to the tinker board
+> ````
+> $ sudo dd if=zboot.img of=/dev/mmcblk1p4
+> $ sudo reboot
+> ````
 
 **This instruction is for Tinker Board on Android OS (Android M/N)**
 
 Static boot logo
 
-Requirement
+* Requirement
 
 1. Please prepare the 24 bit bmp file and the length/width must be divisible by 4.\
     For example : 1000x400, 1920x1080 are OK, but 1921x1000 is not allowed\
@@ -54,7 +53,8 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
     How to rebuild kernel:  
     [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)  
 
-    **NOTE:** Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below
+* NOTE:  
+Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below
 
     ```
     $ convert -version
@@ -70,8 +70,7 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
     ```
     $ sudo apt-get install graphicsmagick-imagemagick-compat
     ```
-Dynamic boot logo
-
+* Dynamic boot logo  
 You can reference the bootanimation.zip and replaced the png file
 inside. The Android framework will play the picture from 0.png to the last png file one by one. And it will
 look like an animation.  
@@ -79,8 +78,7 @@ After you finish the zip file, please put the bootanimation.zip to /system/media
 The zip file name must be bootanimation.zip. You can download the example from below link  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip)
 
-Wallpaper
-
+* Wallpaper  
 Please check the following 2 commits. One is for HDMI and the other is for DSI.  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1)  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
