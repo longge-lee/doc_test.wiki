@@ -1,5 +1,34 @@
 **This instruction is for Tinker Board on Debian OS**
 
+Download
+
+Kernel Code
+````
+$ git clone https://github.com/TinkerBoard/debian_kernel.git
+````  
+GCC  
+````
+$ wget http://releases.linaro.org/components/toolchain/binaries/6.3-2017.05/aarch64-linux-gnu/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz
+$ tar Jxvf gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu.tar.xz -C ~
+````
+Tinker Board logo: /kernel/logo.bmp
+
+Execute in PC
+````
+$ git clone https://github.com/TinkerBoard/debian_kernel.git
+$ cd debian_kernel
+$ git checkout -b tinker_board-debian-3.0.11
+$ cd debian_kernel
+$ make ARCH=arm tinker_board_defconfig
+$ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img -j48
+$ make ARCH=arm CROSS_COMPILE=~/gcc-linaro-6.3.1-2017.05-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf- rk3288-tinker_board.img modules -j48
+````
+compile finish，copy debian-kernel/zboot.img to tinker board
+````
+$ sudo dd if=zboot.img of=/dev/mmcblk1p4
+$ sudo reboot
+````
+
 **This instruction is for Tinker Board on Android OS (Android M/N)**
 
 Static boot logo
