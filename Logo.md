@@ -30,10 +30,9 @@ When compilation has finished, copy "debian-kernel/zboot.img" to the tinker boar
 
 **This instruction is for Tinker Board on Android OS (Android M/N)**
 
-Static boot logo
+* Static boot logo
 
-* Requirement
-
+Requirement  
 1. Please prepare the 24 bit bmp file and the length/width must be divisible by 4.\
     For example : 1000x400, 1920x1080 are OK, but 1921x1000 is not allowed\
     We recommended that you can use the Microsoft paint to save the picture as the 24 bit bmp.\
