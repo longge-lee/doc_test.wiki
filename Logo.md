@@ -2,7 +2,7 @@
 
 **This instruction is for Tinker Board on Android OS (Android M/N)**
 
-#### Static boot logo
+Static boot logo
 
 Requirement
 
@@ -18,13 +18,13 @@ Requirement
     ```
     logo.bmp is the file which is came from step 1 and logo_kernel.bmp is the file which is after convert.
 
-3. Android M: Replace the logo.bmp and logo_kernel.bmp which is came from step 1 and step 2 to the kernel folder\
+3. Android M: Replace the logo.bmp and logo_kernel.bmp which is came from step 1 and step 2 to the kernel folder  
 Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo.bmp and logo_kernel.bmp at kernel folder
 
 4. Rebuild kernel image
-    How to rebuild kernel:\
-    [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)\
-\
+    How to rebuild kernel:  
+    [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)  
+
     **NOTE:** Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below
 
     ```
@@ -41,17 +41,26 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
     ```
     $ sudo apt-get install graphicsmagick-imagemagick-compat
     ```
-#### Dynamic boot logo
+Dynamic boot logo
 
 You can reference the bootanimation.zip and replaced the png file
 inside. The Android framework will play the picture from 0.png to the last png file one by one. And it will
-look like an animation.\
-After you finish the zip file, please put the bootanimation.zip to /system/media/bootanimation.zip\
-The zip file name must be bootanimation.zip. You can download the example from below link\
+look like an animation.  
+After you finish the zip file, please put the bootanimation.zip to /system/media/bootanimation.zip  
+The zip file name must be bootanimation.zip. You can download the example from below link  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/raw/e57382fe021e651a01d3b3f6b3df21a6f5ed19d1/rk3288_vr/bootanimation.zip)
 
-#### Wallpaper
+Wallpaper
 
-Please check the following 2 commits. One is for HDMI and the other is for DSI.\
-[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1)\
-[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)
+Please check the following 2 commits. One is for HDMI and the other is for DSI.  
+[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1)  
+[https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
+
+
+**This instruction is for Tinker Board 2 and Tinker Board 2S on Debian OS**
+  
+  * Download the apk file [Tinker Config App](https://github.com/TinkerBoard/TinkerBoard/files/8110293/TinkerConfig_1.0.2_20220210.apk.zip)
+  * Use the following command install app
+    ```
+    $ adb install TinkerConfig_1.0.2_20220210.apk
+    ```
