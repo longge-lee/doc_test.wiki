@@ -4,7 +4,7 @@
 
 This section demonstrates how create a minimized image from an existing storage.
 The image can be restored back to the storage (either eMMC or SD card) of the next board.  
-**[Note] This instruction is for Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0/Tinker Board 2/Tinker Board 2S**
+**Note:** This instruction is for Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0/Tinker Board 2/Tinker Board 2S**
 
 **Environment:**
 
@@ -81,7 +81,7 @@ as shown below:
     ````
     $ sudo systemctl enable resize-helper
     ````
-    **[NOTE] This step provides recovering whole capacity when restoring the created image back to the storage.**
+    **NOTE:** This step provides recovering whole capacity when restoring the created image back to the storage.
 
  8. Now, this eMMC is ready to be created as an image by **dd**.
 
