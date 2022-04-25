@@ -1,7 +1,5 @@
 ## Resize image/partitions for customers production
 
-### For Tinker Board S
-
 **Purpose:**
 
 This section demonstrates how create a minimized image from an existing storage.
@@ -19,7 +17,7 @@ microSD card: With another Debian installed
 
 **Instruction:**
 
-1. Hardware setting:
+1. Hardware setting: (Only Tinker Boars S need this step)
 
  Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card.); as shown below
 
