@@ -4,7 +4,7 @@
 
 This section demonstrates how create a minimized image from an existing storage.
 The image can be restored back to the storage (either eMMC or SD card) of the next board.  
-** Note : Tinker Board/Tinker Board S/ Tinker Board ...**  
+Note: This instruction is for Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0/Tinker Board 2/Tinker Board 2S
 
 **Environment:**
 
@@ -18,7 +18,7 @@ microSD card: With another Debian installed
 
 **Instruction:**
 
-1. Hardware setting: (Only Tinker Boars S need this step)
+1. Hardware setting: (this step is for Tinker Board S only)  
 
  Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card.); as shown below
 
@@ -26,10 +26,10 @@ microSD card: With another Debian installed
 
  2. Power on the Tinker Board S and it would boot from microSD card
 
- 3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)
-
- **linaro@tinkerboard:~$** ``` sudo apt-get install gparted ```
-
+ 3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)  
+    ````
+    $ sudo apt-get install gparted
+    ````
  4. There’re 3 methods to run Gparted app:
 
  a) Execute it with following command on Terminal:
