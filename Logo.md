@@ -4,7 +4,7 @@
 This instruction is applicable for Tinker Board and Tinker Board 2 with Android 11 OS
 1. Requirements  
 
-      a. Type-C USB cable (for Tinker Board 2) or WIFI available (for Tinker Board and Tinker board 2)
+      a. Type-C USB cable (for Tinker Board 2) or WIFI available (for Tinker Board, Tinker Board R2.0 and Tinker Board 2)
 
       b. bootanimation.zip file 
       You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
