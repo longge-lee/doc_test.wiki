@@ -19,8 +19,8 @@ microSD card: With another Debian installed
 **Instruction:**
 
 1. Hardware setting: (this step is for Tinker Board S only)  
-
- Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card.); as shown below
+  Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card)  
+as shown below:
 
  ![Tinker_maskrom_mode](https://user-images.githubusercontent.com/89904531/154900689-e52d2583-cae5-400e-9286-42562eff6274.png)
 
