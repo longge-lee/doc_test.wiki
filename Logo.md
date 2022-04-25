@@ -1,6 +1,6 @@
-## Changing the Boot Logo
+# Changing the Boot Logo
 
-### Changing the Android 11 Boot Animation
+## Changing the Android 11 Boot Animation
 This instruction is applicable for Tinker Board and Tinker Board 2 with Android 11 OS
 1. Requirements  
 
@@ -22,7 +22,7 @@ This instruction is applicable for Tinker Board and Tinker Board 2 with Android 
       ````
 4. After reboot, you can get your own Android boot animation.  
 
-### Tinker Board on Debian OS
+## Tinker Board on Debian OS
 
 * Download
 
