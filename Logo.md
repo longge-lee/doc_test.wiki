@@ -1,4 +1,6 @@
-**This instruction is for Tinker Board on Debian OS**
+## Changing the Boot Logo
+
+**This instruction is for Tinker Board and Tinker Board S on Debian OS**
 
 * Download
 
@@ -29,11 +31,12 @@
   $ sudo reboot
   ````
 
-**This instruction is for Tinker Board on Android OS (Android M/N)**
+**This instruction is for Tinker Board and Tinker Board S on Android OS (Android M/N)**
 
 * Static boot logo
 
   Requirement
+
 1. Please prepare the 24 bit bmp file and the length/width must be divisible by 4.  
     For example : 1000x400, 1920x1080 are OK, but 1921x1000 is not allowed  
     We recommended that you can use the Microsoft paint to save the picture as the 24 bit bmp.  
@@ -49,24 +52,22 @@
 3. Android M: Replace the logo.bmp and logo_kernel.bmp which is came from step 1 and step 2 to the kernel folder  
 Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo.bmp and logo_kernel.bmp at kernel folder
 
-4. Rebuild kernel image  
-   How to rebuild kernel:  
-   [https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)  
+4. Rebuild kernel image: [How to rebuild kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)  
 
 >   **NOTE** : Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below  
 > ````
-> $ convert -version
-> Version: ImageMagick 6.6.9-7 2017-03-14 Q16 http://www.imagemagick.org
-> Copyright: Copyright (C) 1999-2011 ImageMagick Studio LLC
-> Features: OpenMP
+>  $ convert -version
+>  Version: ImageMagick 6.6.9-7 2017-03-14 Q16 http://www.imagemagick.org
+>  Copyright: Copyright (C) 1999-2011 ImageMagick Studio LLC
+>  Features: OpenMP
 > ````
 > If your OS is Ubuntu 12.04，just use apt to get the convert package
 > ````
-> $ sudo apt-get install imagemagick
+>  $ sudo apt-get install imagemagick
 > ````
 > If you have no Ubuntu 12.04, you can use the Tinker Board with [Tinker-OS V2.0.3](https://github.com/TinkerBoard/debian_kernel/releases/download/2.0.3/20170928-tinker-board-linaro-stretch-alip-v2.0.3.img.zip)
 > ````
-> $ sudo apt-get install graphicsmagick-imagemagick-compat
+>  $ sudo apt-get install graphicsmagick-imagemagick-compat
 > ````
 
 * Dynamic boot logo
@@ -83,12 +84,78 @@ The zip file name must be bootanimation.zip. You can download the example from b
   Please check the following 2 commits. One is for HDMI and the other is for DSI.  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/a5a00b724063b3992a1e6ad711e69e0f4ecd63ce?at=sbc/tinkerboard/asus/Android-6.0.1)  
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
-
-
-**This instruction is for Tinker Board 2 and Tinker Board 2S on Debian OS**
   
-  * Download the apk file [Tinker Config App](https://github.com/TinkerBoard/TinkerBoard/files/8110293/TinkerConfig_1.0.2_20220210.apk.zip)
-  * Use the following command install app
-    ```
+  
+**This instruction is for Tinker Board 2 and Tinker Board 2S on Debian OS**
+
+* Method 1:
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
+
+    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp and rename it to logo_kernel.bmp
+
+4. Replace logo.bmp and logo_kernel.bmp with logo.bmp and logo_kernel.bmp under sourcecode/kernel.
+
+5. Build kernel image and flash kernel image.
+
+* Method 2:
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
+
+    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp to sourcecode/kernel/scripts/
+
+4. Execute the following command on the ubuntu server:
+
+    `./bmpconvert logo.bmp`
+
+5. You will see the following message after the command is successful
+
+    ![image](https://user-images.githubusercontent.com/5523365/156532686-49227918-771c-4b4d-a414-41bd66b7710e.png)
+
+6. Powering on device, and open terminal. 
+
+    Enter “reboot-bootloader” in terminal to enter fastboot mode
+
+7. Execute command to flash logo.bmp into splash partition
+
+    `fastboot flash splash logo.bmp`
+
+
+**This instruction is for Tinker Board 2 and Tinker Board 2S on Android OS**
+
+1. Download and Install Tinker Config App
+
+    Download the apk file [Tinker Config App](https://github.com/TinkerBoard/TinkerBoard/files/8110293/TinkerConfig_1.0.2_20220210.apk.zip) and use the following command to install app
+    ````
     $ adb install TinkerConfig_1.0.2_20220210.apk
-    ```
+    ````
+2. Launch Tinker Config App
+
+![Tinker Board 2_ChangeBootLogo_1](https://user-images.githubusercontent.com/89904531/154982475-6bb758fc-57af-4eb1-a409-d296f376ab5f.png)
+
+3. Press “Boot Logo” button.
+
+![Tinker Board 2_ChangeBootLogo_2](https://user-images.githubusercontent.com/89904531/154982497-1f22acd3-f013-4b44-92d6-76179bf8dae9.png)
+
+4. Press “Change Image” button.
+
+![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
+
+5. Select the image you want to set, and press “Apply” button.
+
+![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
+
+6. Reboot the device, and you can get your own boot logo.
+
+
+
+***
+
