@@ -1,6 +1,29 @@
 ## Changing the Boot Logo
 
-### for Tinker Board and Tinker Board S on Debian OS
+### Changing the Android 11 Boot Animation
+This instruction is applicable for Tinker Board and Tinker Board 2 with Android 11 OS
+1. Requirements  
+
+      a. Type-C USB cable (for Tinker Board 2 only) or WIFI available (for Tinker Board and Tinker board 2)
+
+      b. bootanimation.zip file 
+      You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
+
+2. Connect Tinker Board 2 to PC with Type-C USB cable or connect to the device over Wi-Fi  
+      ````
+      $ adb connect <Tinker IP address>
+      ````
+3. Push bootanimation.zip to Tinker Board 2/S  
+
+      ````
+      $ adb root
+      $ adb remount 
+      $ adb push bootanimation.zip product/media/bootanimation.zip 
+      $ adb reboot
+      ````
+4. After reboot, you can get your own Android boot animation.  
+
+### for Tinker Board on Debian OS
 
 * Download
 
@@ -31,7 +54,7 @@
   $ sudo reboot
   ````
 
-### for Tinker Board and Tinker Board S on Android OS (Android M/N)
+### for Tinker Board on Android OS (Android M/N)
 
 * Static boot logo
 
@@ -86,7 +109,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
   
   
-### for Tinker Board 2 and Tinker Board 2S on Debian OS
+### for Tinker Board 2 on Debian OS
 
 * Method 1:
 
@@ -129,7 +152,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
     `fastboot flash splash logo.bmp`
 
 
-### for Tinker Board 2 and Tinker Board 2S on Android OS
+### for Tinker Board 2 on Android OS
 
 1. Download and Install Tinker Config App
 
