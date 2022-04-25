@@ -1,20 +1,19 @@
 ## Resize image/partitions for Debian OS
 
-**Purpose:**
-
-This section demonstrates how create a minimized image from an existing storage.
+**Purpose:**  
+  
+ * This section demonstrates how create a minimized image from an existing storage.
 The image can be restored back to the storage (either eMMC or SD card) of the next board.  
-**Note:** This instruction is for Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0/Tinker Board 2/Tinker Board 2S**
+**Note:** This instruction is for Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0/Tinker Board 2/Tinker Board 2S
 
 **Environment:**
 
-Board: Tinker Board S
+ * Board: Tinker Board S  
 
-OS: Tinker_Board-Debian-Stretch-V2.1.11-20200310.img
+ * OS: Tinker_Board-Debian-Stretch-V2.1.11-20200310.img  
 
-microSD card: With another Debian installed 
-
-(It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.)
+ * microSD card: With another Debian installed.  
+**Note:** It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.
 
 **Instruction:**
 
