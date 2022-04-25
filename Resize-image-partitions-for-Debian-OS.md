@@ -3,7 +3,8 @@
 **Purpose:**
 
 This section demonstrates how create a minimized image from an existing storage.
-The image can be restored back to the storage (either eMMC or SD card) of the next board.
+The image can be restored back to the storage (either eMMC or SD card) of the next board.  
+** Note : Tinker Board/Tinker Board S/ Tinker Board ...**  
 
 **Environment:**
 
