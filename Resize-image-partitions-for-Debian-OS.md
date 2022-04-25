@@ -1,4 +1,4 @@
-## Resize image/partitions for customers production
+## Resize image/partitions for Debian OS
 
 **Purpose:**
 
