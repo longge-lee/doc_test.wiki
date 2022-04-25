@@ -1,6 +1,6 @@
 ## Changing the Boot Logo
 
-### This instruction is for Tinker Board and Tinker Board S on Debian OS
+### for Tinker Board and Tinker Board S on Debian OS
 
 * Download
 
@@ -31,7 +31,7 @@
   $ sudo reboot
   ````
 
-### This instruction is for Tinker Board and Tinker Board S on Android OS (Android M/N)
+### for Tinker Board and Tinker Board S on Android OS (Android M/N)
 
 * Static boot logo
 
@@ -86,7 +86,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
   
   
-### This instruction is for Tinker Board 2 and Tinker Board 2S on Debian OS
+### for Tinker Board 2 and Tinker Board 2S on Debian OS
 
 * Method 1:
 
@@ -129,7 +129,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
     `fastboot flash splash logo.bmp`
 
 
-### This instruction is for Tinker Board 2 and Tinker Board 2S on Android OS
+### for Tinker Board 2 and Tinker Board 2S on Android OS
 
 1. Download and Install Tinker Config App
 
