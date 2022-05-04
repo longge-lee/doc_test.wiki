@@ -2,7 +2,8 @@
 ### Build Debian  
 
 **For Tinker Board 2 and Tinker Board 2S**  
-**Kernel 4.4**  
+&nbsp;  
+**Kernel 4.4**
   1. **Installing the build tools**  
       ````
       $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
@@ -25,6 +26,7 @@
       Ex:  
       ![image](https://user-images.githubusercontent.com/51226852/166638757-c057a622-6996-45ea-a65f-f947a8ae6688.png)
 
+&nbsp;  
 
 **Kernel 4.19**  
 1. **Install Docker environment**
