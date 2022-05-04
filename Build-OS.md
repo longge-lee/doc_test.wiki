@@ -92,5 +92,6 @@
         ````
         It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
 
+&nbsp;  
 
 ### Build Android
