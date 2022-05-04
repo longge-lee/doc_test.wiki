@@ -1,5 +1,5 @@
 ## Build OS, Kernel & Uboot instruction
-### Debian  
+### Build Debian  
 
 **For Tinker Board 2 and Tinker Board 2S**  
 
@@ -88,4 +88,4 @@
       $ ./build.sh debian
       ````
       It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
-### Android
+### Build Android
