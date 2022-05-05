@@ -174,41 +174,47 @@ Go to to the directory where you have downloaded the Android source and execute 
     ./docker_builder/docker-builder-run.sh
 Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
 
-**Android N for Tinker Board (S) and Tinker Board (S) R2.0:**
-
+  * **Android N:**  
+    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0 )**
+    ````
     ./build.sh
+    ````
+    The image will be stored as the following in the directory where you have downloaded the source.
 
-The image will be stored as the following in the directory where you have downloaded the source.
+    ./IMAGE/Tinker_Board-AndroidN-eng-YYYYMMDD.HHMM/IMAGES/update.img
 
-./IMAGE/Tinker_Board-AndroidN-eng-YYYYMMDD.HHMM/IMAGES/update.img
+    Please download the [SpiImageTools](https://gitlab.com/rockchip-group/RKTools/-/blob/rk3399/mid/develop9.0/windows/SpiImageTools_v1.41.zip) for Windows.  
+    Execute the file SpiImageTools.exe and click on the top-left button to load the file update.img. Then, click on the bottom-left button to generate the image which is able to be flashed to the board via UMS mode. The image is stored as data.in along with the file SpiImageTools.exe.  
 
-Please download the [SpiImageTools](https://gitlab.com/rockchip-group/RKTools/-/blob/rk3399/mid/develop9.0/windows/SpiImageTools_v1.41.zip) for Windows.
-
-Execute the file SpiImageTools.exe and click on the top-left button to load the file update.img. Then, click on the bottom-left button to generate the image which is able to be flashed to the board via UMS mode. The image is stored as data.in along with the file SpiImageTools.exe.
-
-**Android 10 for Tinker Board 2/2S:**
-
+  * **Android 10:**  
+    **( For Tinker Board 2 / Tinker Board 2S )**
+    ````
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
     ./build.sh -UKAu
-The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+    ````
+    The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.  
 
-./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
+    ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
-**Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:**
-
+  * **Android 11:**  
+    **( For Tinker Board R2.0 / Tinker Board S R2.0 / Tinker Board 2 / Tinker Board 2S )**
+    ````
     source build/envsetup.sh
     lunch WW_Tinker_Board-userdebug
     ./build.sh -UCKAu
-The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+    ````
+    The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
 
-./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img
+    ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img
 
-**Android 11 Tinker Board 2/2S:**
-
+  * **Android 11:**  
+    **( For Tinker Board 2 / Tinker Board 2S )**
+    ````
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
     ./build.sh -UCKAu
-The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+    ````
+    The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
 
-./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
+    ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
