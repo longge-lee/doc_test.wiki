@@ -98,7 +98,7 @@
 Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 #### Download the Android source
 Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
-##### Initiale a Repo client
+**Initiale a Repo client**  
 Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
 ````
 repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION
@@ -162,7 +162,7 @@ repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m 
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
     ````
-##### Download the Android source tree
+**Download the Android source tree**  
 To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
 ````
 repo sync
