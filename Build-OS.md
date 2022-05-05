@@ -3,7 +3,7 @@
 
 **For Tinker Board 2 and Tinker Board 2S**  
 &nbsp;  
-**Kernel 4.4**
+#### Kernel 4.4
   1. **Installing the build tools**  
       ````
       $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
@@ -28,7 +28,7 @@
 
 &nbsp;  
 
-**Kernel 4.19**  
+#### Kernel 4.19  
 1. **Install Docker environment**
     * Uninstall old versions
       ````
