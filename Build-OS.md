@@ -1,5 +1,5 @@
 ## Build OS, Kernel & Uboot instruction
-### Debian build instruction for Tinker Board 2
+### Debian build instruction
 **( For Tinker Board 2 / Tinker Board 2S )**
 #### Kernel 4.4  
   1. **Installing the build tools**  
