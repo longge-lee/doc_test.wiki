@@ -206,10 +206,9 @@ Once it is done. You are in the shell of this newly started Docker container and
     ````
     The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
 
-    ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img
+    ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img  
 
-  * **Android 11:**  
-    **( For Tinker Board 2 / Tinker Board 2S )**
+    **( For Tinker Board 2 / Tinker Board 2S )**  
     ````
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
@@ -218,3 +217,7 @@ Once it is done. You are in the shell of this newly started Docker container and
     The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
 
     ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
+
+&nbsp;  
+
+***
