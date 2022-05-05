@@ -1,5 +1,5 @@
 ## Build OS, Kernel & Uboot instruction
-### Build Debian  
+### Debian Build Instruction
 
 **For Tinker Board 2 and Tinker Board 2S**  
 &nbsp;  
@@ -94,4 +94,4 @@
 
 &nbsp;  
 
-### Build Android
+### Android Build Instruction
