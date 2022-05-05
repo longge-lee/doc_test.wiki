@@ -1,6 +1,6 @@
 ## Build OS, Kernel & Uboot instruction
 ### Debian build instruction for Tinker Board 2
-**( Tinker Board 2 / Tinker Board 2S )**
+**( For Tinker Board 2 / Tinker Board 2S )**
 #### Kernel 4.4  
   1. **Installing the build tools**  
       ````
@@ -97,71 +97,77 @@
 #### Establish a build environment
 Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 #### Download the Android source
-Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
+Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
 ##### Initiale a Repo client
 Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
-
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION
-
+````
+repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION
+````
 Optionally, you can also specify the initial manifest file with the option "-m NAME.xml" for the specific release for that project.
-
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
-
-**Android N for Tinker Board (S) and Tinker Board (S) R2.0:**
-
+````
+repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
+````
+  * **Android N:**  
+    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0)**
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.23.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.22.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.18.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.14.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.5.xml
-
-**Android 10 for Tinker Board 2/2S:**
-
+    ````
+  * **Android 10:**  
+    **( For Tinker Board 2 / Tinker Board 2S )**
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-0.0.3.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-1.0.0.xml
-
-**Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:**
-
+    ````
+  * **Android 11:**  
+    **( For Tinker Board R2.0 / Tinker Board S R2.0 / Tinker Board 2 / Tinker Board 2S )**
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board-android11-1.0.0.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.1.xml
-
-or
-
+    ````
+    or
+    ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
+    ````
 ##### Download the Android source tree
 To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+````
+repo sync
+````
 
-    repo sync
 #### Build Android
 Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
 
