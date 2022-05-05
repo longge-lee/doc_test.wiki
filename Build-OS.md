@@ -1,9 +1,7 @@
 ## Build OS, Kernel & Uboot instruction
-### Debian Build Instruction
-
-**For Tinker Board 2 and Tinker Board 2S**  
+### Debian Build Instruction for Tinker Board 2 and Tinker Board 2S
 &nbsp;  
-#### Kernel 4.4
+#### Kernel 4.4  
   1. **Installing the build tools**  
       ````
       $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
