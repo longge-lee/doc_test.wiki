@@ -1,4 +1,5 @@
 ## Build OS, Kernel & Uboot instruction
+
 ### Debian build instruction
 **( For Tinker Board 2 / Tinker Board 2S )**
 #### Kernel 4.4  
@@ -109,7 +110,7 @@ Optionally, you can also specify the initial manifest file with the option "-m N
 repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
 ````
   * **Android N:**  
-    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0)**
+    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0 )**
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
     ````
