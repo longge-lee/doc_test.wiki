@@ -18,10 +18,10 @@ Please get into it from "Setting" Application
 
 <img width="960" alt="AsusDebugger_v3 03_1" src="https://user-images.githubusercontent.com/89904531/155081640-e6943c18-8df9-4d4a-bc74-4272c844eaf5.png">
 
-**2. Set the configuration of logs**:
-1. The path of capturing logs is shown at "Log file location", it is default set to "/sdcard/Logs"
-2. "Logcat/kernel/tcpdump rotate number" is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump. 
-3. "Logcat/kernel file size" is used to decide the size of log files. It affects logcat, and kernel.
+2. **Set the configuration of logs:**
+    1. The path of capturing logs is shown at "Log file location", it is default set to "/sdcard/Logs"
+    2. "Logcat/kernel/tcpdump rotate number" is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump. 
+    3. "Logcat/kernel file size" is used to decide the size of log files. It affects logcat, and kernel.
 
 ![AsusDebugger_v3 03_2](https://user-images.githubusercontent.com/89904531/155081912-671ac993-546c-4639-bfa6-e1c3a0f49b2a.png)
 
