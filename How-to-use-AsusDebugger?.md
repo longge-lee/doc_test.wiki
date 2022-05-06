@@ -109,20 +109,20 @@ Support matrix:
     You CAN’T find AsusDebugger icon in Launcher. Please get into it from "**Settings**" Application
     1. In Launcher, You can find the Settings icon. Go to Settings and click **"About tablet"**.
 
-        ![image](https://user-images.githubusercontent.com/51226852/167122220-0a9c8a01-7c18-49c1-8a86-327d914d4d75.png)
+        ![AsusDebugger_1_1](https://user-images.githubusercontent.com/51226852/167129333-43183416-d02d-4d1b-9627-69ebe6b3c1bf.png)
 
     2. Click **“Android Version”** preference.
 
-        ![image](https://user-images.githubusercontent.com/51226852/167122285-90893870-8093-4af0-b78b-a68cd9edc1d7.png)
+        ![AsusDebugger_1_2](https://user-images.githubusercontent.com/51226852/167129360-7f974e73-61fd-422f-8741-8dc08b70acb4.png)
 
     3. Continuously click 10 times the preference of **“Build number”** and will get into AsusDebugger.
 
-       ![image](https://user-images.githubusercontent.com/51226852/167122553-a48d880f-14cb-4b09-b526-78e518cd89c4.png)
+        <img width="574" alt="AsusDebugger_1_3" src="https://user-images.githubusercontent.com/51226852/167129504-b0bf6015-31df-40f5-a2e1-d5fe3cfd7146.png">
      
-        P.S. There is a quick way. Please see **Section 6**.
+        **NOTE:** There is a quick way. Please see **Section 6**.
 
 2. **Set the configuration of logs:**
-    1. The path of capturing logs is shown at "Log file location", it is default set to **"/sdcard/Logs"**.
+    1. The path of capturing logs is shown at **"Log file location"**, it is default set to **"/sdcard/Logs"**.
     2. **"Logcat/kernel/tcpdump rotate number"** is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump.
     3. **"Logcat/kernel file size"** is used to decide the size of log files. It affects logcat, and kernel.
 
