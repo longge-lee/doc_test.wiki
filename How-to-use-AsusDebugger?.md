@@ -11,8 +11,9 @@ Support matrix:
 ### Android N - ASUS Debugger v3.03
 * **For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0**  
 * **This instruction describes behaviors with the version AsusDebugger v3.03**  
+
 1. **Start AsusDebugger:**  
-Please get into it from "Setting" Application
+  Please get into it from "Setting" Application  
     1. In Launcher, You can find Setting icon. Go to Setting and click About tablet.
     2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.  (P.S. There is a quick way. Please see Section 6.)
 
