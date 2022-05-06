@@ -16,73 +16,71 @@ Please get into it from "Setting" Application
     1. In Launcher, You can find Setting icon. Go to Setting and click About tablet.
     2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.  (P.S. There is a quick way. Please see Section 6.)
 
-<img width="960" alt="AsusDebugger_v3 03_1" src="https://user-images.githubusercontent.com/89904531/155081640-e6943c18-8df9-4d4a-bc74-4272c844eaf5.png">
+        <img width="960" alt="AsusDebugger_v3 03_1" src="https://user-images.githubusercontent.com/89904531/155081640-e6943c18-8df9-4d4a-bc74-4272c844eaf5.png">
 
 2. **Set the configuration of logs:**
     1. The path of capturing logs is shown at "Log file location", it is default set to "/sdcard/Logs"
     2. "Logcat/kernel/tcpdump rotate number" is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump. 
     3. "Logcat/kernel file size" is used to decide the size of log files. It affects logcat, and kernel.
 
-![AsusDebugger_v3 03_2](https://user-images.githubusercontent.com/89904531/155081912-671ac993-546c-4639-bfa6-e1c3a0f49b2a.png)
+        ![AsusDebugger_v3 03_2](https://user-images.githubusercontent.com/89904531/155081912-671ac993-546c-4639-bfa6-e1c3a0f49b2a.png)
 
-**3. Start to catch logs**:
-1. In Debugger, the logcat logs and kernel logs have been separated, if you need "**Enable capture logcat**" and "**Enable capture kernel**", make sure those toggles are checked.
+3. **Start to catch logs:**
+    1. In Debugger, the logcat logs and kernel logs have been separated, if you need "**Enable capture logcat**" and "**Enable capture kernel**", make sure those toggles are checked.
 
-![AsusDebugger_v3 03_3](https://user-images.githubusercontent.com/89904531/155082208-c4be7420-5c73-43ab-a2d6-ec90ca74997a.png)
+        ![AsusDebugger_v3 03_3](https://user-images.githubusercontent.com/89904531/155082208-c4be7420-5c73-43ab-a2d6-ec90ca74997a.png)
 
-2. To enable tcpdump log for debugging internet related issue, make sure "Enable tcpdump" toggle is checked.
+    2. To enable tcpdump log for debugging internet related issue, make sure "Enable tcpdump" toggle is checked.
 
-![AsusDebugger_v3 03_4](https://user-images.githubusercontent.com/89904531/155082334-7f3643ea-30e3-403c-b681-8181cc1fa894.png)
+        ![AsusDebugger_v3 03_4](https://user-images.githubusercontent.com/89904531/155082334-7f3643ea-30e3-403c-b681-8181cc1fa894.png)
 
-**4. Collecting Logs**:
-1. When a bug is found, please press "COLLECT LOGS" button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
+4. **Collecting Logs:**
+    1. When a bug is found, please press "COLLECT LOGS" button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
 
-![AsusDebugger_v3 03_5](https://user-images.githubusercontent.com/89904531/155082584-57353fd4-0137-41d7-8aa2-6f02c96cf889.png)
+        ![AsusDebugger_v3 03_5](https://user-images.githubusercontent.com/89904531/155082584-57353fd4-0137-41d7-8aa2-6f02c96cf889.png)
 
-2. AsusDebugger runs dumpstate automatically when you request collecting logs and it will take some time (2~3 minutes) to generate current system state and information.
+    2. AsusDebugger runs dumpstate automatically when you request collecting logs and it will take some time (2~3 minutes) to generate current system state and information.
 
-![AsusDebugger_v3 03_6](https://user-images.githubusercontent.com/89904531/155082730-8275623c-d9b9-4db2-8c0e-c78406ff1add.png)
+        ![AsusDebugger_v3 03_6](https://user-images.githubusercontent.com/89904531/155082730-8275623c-d9b9-4db2-8c0e-c78406ff1add.png)
 
-Moreover, AsusDebugger collect logs you captured. Once collecting procedure is done, a dialog will be prompted to inform you of the path of the collected logs as follow.
+        Moreover, AsusDebugger collect logs you captured. Once collecting procedure is done, a dialog will be prompted to inform you of the path of the collected logs as follow.
 
-![AsusDebugger_v3 03_7](https://user-images.githubusercontent.com/89904531/155082766-11b5a9fb-fde9-4479-b3c4-6eb07d42777c.png)
+        ![AsusDebugger_v3 03_7](https://user-images.githubusercontent.com/89904531/155082766-11b5a9fb-fde9-4479-b3c4-6eb07d42777c.png)
 
-**5. Output Debugger files**:
-1. After connecting device to computer, drag the status bar and press "USB drive". 
+5. **Output Debugger files:**
+    1. After connecting device to computer, drag the status bar and press "USB drive". 
 
-<img width="807" alt="AsusDebugger_v3 03_8" src="https://user-images.githubusercontent.com/89904531/155083025-22f7a918-346f-4784-9ac7-ed4e82ddd3aa.png">
+        <img width="807" alt="AsusDebugger_v3 03_8" src="https://user-images.githubusercontent.com/89904531/155083025-22f7a918-346f-4784-9ac7-ed4e82ddd3aa.png">
 
-2. Log files in /sdcard/logs are logs for current capture session.
-3. All collected logs go to /sdcard/Logs_collected/ directory
-4. Copy collected log to USB drive
+    2. Log files in /sdcard/logs are logs for current capture session.
+    3. All collected logs go to /sdcard/Logs_collected/ directory
+    4. Copy collected log to USB drive
 
-**6. Quickly enter AsusDebugger**:
+6. **Quickly enter AsusDebugger:**
 
-In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking.
+    In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking.
 
-![AsusDebugger_v3 03_9](https://user-images.githubusercontent.com/89904531/155083251-16ddc2e1-14cd-4354-b748-99d4c4091d29.png)
+    ![AsusDebugger_v3 03_9](https://user-images.githubusercontent.com/89904531/155083251-16ddc2e1-14cd-4354-b748-99d4c4091d29.png)
 
-**7. Other function**:
+7. **Other function:**
 
-1. Detect reboot - 
-If you want to detect whether the device is rebooted, make sure "Detect reboot" toggle is checked.
-![AsusDebugger_v3 03_10](https://user-images.githubusercontent.com/89904531/155083419-813e03a7-0820-4c5c-871b-befac2edb583.png)
+    1. Detect reboot - If you want to detect whether the device is rebooted, make sure "Detect reboot" toggle is checked.
+    
+        ![AsusDebugger_v3 03_10](https://user-images.githubusercontent.com/89904531/155083419-813e03a7-0820-4c5c-871b-befac2edb583.png)
 
-If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
+        If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
 
-![AsusDebugger_v3 03_11](https://user-images.githubusercontent.com/89904531/155083490-2236e0eb-259b-4b35-8d82-fdf6c69d04ad.png)
+        ![AsusDebugger_v3 03_11](https://user-images.githubusercontent.com/89904531/155083490-2236e0eb-259b-4b35-8d82-fdf6c69d04ad.png)
 
-2. Display usage - 
-If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure "Display CPU/GPU/MEM usage and battery level" toggle is checked. A floating window displays information at right-bottom corner.
+    2. Display usage - If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure "Display CPU/GPU/MEM usage and battery level" toggle is checked. A floating window displays information at right-bottom corner.
 
-![AsusDebugger_v3 03_12](https://user-images.githubusercontent.com/89904531/155084082-ee6d6822-8a50-4e6f-9bc0-f3e94d9a42b3.png)
+        ![AsusDebugger_v3 03_12](https://user-images.githubusercontent.com/89904531/155084082-ee6d6822-8a50-4e6f-9bc0-f3e94d9a42b3.png)
 
-PS. GPU usage cannot be shown on TinkerBoard.
+        PS. GPU usage cannot be shown on TinkerBoard.
 
-3. Ping test - 
-If you want to test the network connection, can use "Run PING test command" to run ping test
+    3. Ping test - If you want to test the network connection, can use "Run PING test command" to run ping test
 
-![AsusDebugger_v3 03_13](https://user-images.githubusercontent.com/89904531/155084645-29bc4a47-057e-45d7-a737-d7c4431b8d04.png)
+        ![AsusDebugger_v3 03_13](https://user-images.githubusercontent.com/89904531/155084645-29bc4a47-057e-45d7-a737-d7c4431b8d04.png)
 
 
 
