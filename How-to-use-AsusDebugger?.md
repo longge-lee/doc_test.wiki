@@ -15,12 +15,15 @@ Support matrix:
 1. **Start AsusDebugger:**
 
     Please get into it from **"Settings"** Application  
-    1. In Launcher, You can find Settings icon. Go to Settings and click About tablet.
-    2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.
+    1. In Launcher, You can find Settings icon. Go to Settings and click **"About tablet"**.
+
+        <img width="960" alt="AsusDebugger_v3 03_0" src="https://user-images.githubusercontent.com/51226852/167125163-54ae7209-d3ab-444d-88e9-908cbfff1d2f.png">
+
+     2. Continuously click 7 times the preference of **“Kernel version”** and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.
 
         <img width="960" alt="AsusDebugger_v3 03_1" src="https://user-images.githubusercontent.com/89904531/155081640-e6943c18-8df9-4d4a-bc74-4272c844eaf5.png">
 
-        P.S. There is a quick way. Please see **Section 6**.
+        **NOTE:** There is a quick way. Please see **Section 6**.
 
 2. **Set the configuration of logs:**
     1. The path of capturing logs is shown at **"Log file location"**, it is default set to **"/sdcard/Logs"**
@@ -83,8 +86,8 @@ Support matrix:
         If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner.
 
         ![AsusDebugger_v3 03_12](https://user-images.githubusercontent.com/89904531/155084082-ee6d6822-8a50-4e6f-9bc0-f3e94d9a42b3.png)
-
-        PS. GPU usage cannot be shown on TinkerBoard.
+   
+        **NOTE:** GPU usage cannot be shown on Tinker Board.
 
     3. **Ping test**
 
@@ -94,24 +97,34 @@ Support matrix:
 
 
 
+
+
+
 ### Android 10 - ASUS Debugger v3.10
 * **For Tinker Board 2 / Tinker Board 2S** 
 * **This instruction describes behaviors with the version AsusDebugger v3.10**
 
-1. **Start AsusDebugger:**  
-  Please get into it from "**Settings**" Application
-    1. In Launcher, You can find the Settings icon
-![image](https://user-images.githubusercontent.com/51226852/167110681-1f008eea-6cc3-4fe4-b450-e74be1afe30d.png)
-. Go to Settings and click "About tablet".
-    2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.
+1. **Start AsusDebugger:**
 
-        ![AsusDebugger_1](https://user-images.githubusercontent.com/89904531/155087412-5a3b1274-e32f-4a20-b986-a66638f51a38.png)
+    You CAN’T find AsusDebugger icon in Launcher. Please get into it from "**Settings**" Application
+    1. In Launcher, You can find the Settings icon. Go to Settings and click **"About tablet"**.
+
+        ![image](https://user-images.githubusercontent.com/51226852/167122220-0a9c8a01-7c18-49c1-8a86-327d914d4d75.png)
+
+    2. Click **“Android Version”** preference.
+
+        ![image](https://user-images.githubusercontent.com/51226852/167122285-90893870-8093-4af0-b78b-a68cd9edc1d7.png)
+
+    3. Continuously click 10 times the preference of **“Build number”** and will get into AsusDebugger.
+
+       ![image](https://user-images.githubusercontent.com/51226852/167122553-a48d880f-14cb-4b09-b526-78e518cd89c4.png)
      
         P.S. There is a quick way. Please see **Section 6**.
+
 2. **Set the configuration of logs:**
-    1. The path of capturing logs is shown at "Log file location", it is default set to "/sdcard/Logs"
-    2. "Logcat/kernel/tcpdump rotate number" is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump.
-    3. "Logcat/kernel file size" is used to decide the size of log files. It affects logcat, and kernel.
+    1. The path of capturing logs is shown at "Log file location", it is default set to **"/sdcard/Logs"**.
+    2. **"Logcat/kernel/tcpdump rotate number"** is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump.
+    3. **"Logcat/kernel file size"** is used to decide the size of log files. It affects logcat, and kernel.
 
         ![AsusDebugger_2](https://user-images.githubusercontent.com/89904531/154931142-34829d9b-7131-4ce5-977d-52410978695d.png)
 
@@ -167,6 +180,9 @@ Support matrix:
 
         ![AsusDebugger_7-4](https://user-images.githubusercontent.com/89904531/154933618-24980ffb-17f1-4b55-9c0f-12648e62b81d.png)
         ![AsusDebugger_7-5](https://user-images.githubusercontent.com/89904531/154933632-2af4eedf-7fab-4b32-b73f-70aa8c8abbde.png)
+
+
+
 
 
 ### Android 11 - ASUS Debugger v3.11
