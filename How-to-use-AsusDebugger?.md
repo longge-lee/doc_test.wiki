@@ -2,19 +2,19 @@
 
 Support matrix: 
 
-| - | Tinker Board Android 7 | Tinker Board 2S Android 10 | Tinker Board Android 11 |Tinker Board 2S Android 11 |
-| --- | --- | --- | --- | --- | 
-| ASUS Debugger v.3.03 | ✓ | - | - | - |
-| ASUS Debugger v.3.10 | - | ✓ | - | - |
-| ASUS Debugger v.3.11 | - | - | ✓ | ✓ |
+| - | Android N | Android 10 | Android 11 |
+| --- | --- | --- | --- |
+| ASUS Debugger v.3.03 | ✓ | - | - |
+| ASUS Debugger v.3.10 | - | ✓ | - |
+| ASUS Debugger v.3.11 | - | - | ✓ |
 
-### ASUS Debugger v3.03 (Android 7 on Tinker Board S)
-
-**This instruction describes behaviors with the version AsusDebugger v3.03 (supports Android N)**
-**1. Start AsusDebugger**:  Please get into it from "Settings" Application
+### Android N - ASUS Debugger v3.03
+* **For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0**  
+* **This instruction describes behaviors with the version AsusDebugger v3.03**  
+1. **Start AsusDebugger:**  
 Please get into it from "Setting" Application
-1. In Launcher, You can find Setting icon. Go to Setting and click About tablet.
-2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.  (P.S. There is a quick way. Please see Section 6.)
+    1. In Launcher, You can find Setting icon. Go to Setting and click About tablet.
+    2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times.  (P.S. There is a quick way. Please see Section 6.)
 
 <img width="960" alt="AsusDebugger_v3 03_1" src="https://user-images.githubusercontent.com/89904531/155081640-e6943c18-8df9-4d4a-bc74-4272c844eaf5.png">
 
