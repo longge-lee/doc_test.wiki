@@ -59,8 +59,8 @@ Support matrix:
 
         <img width="807" alt="AsusDebugger_v3 03_8" src="https://user-images.githubusercontent.com/89904531/155083025-22f7a918-346f-4784-9ac7-ed4e82ddd3aa.png">
 
-    2. Log files in /sdcard/logs are logs for current capture session.
-    3. All collected logs go to /sdcard/Logs_collected/ directory
+    2. Log files in **/sdcard/logs** are logs for current capture session.
+    3. All collected logs go to **/sdcard/Logs_collected/** directory
     4. Copy collected log to USB drive
 
 6. **Quickly enter AsusDebugger:**
@@ -106,16 +106,17 @@ Support matrix:
 
 1. **Start AsusDebugger:**
 
-    You CAN’T find AsusDebugger icon in Launcher. Please get into it from "**Settings**" Application
-    1. In Launcher, You can find the Settings icon. Go to Settings and click **"About tablet"**.
+    You **CAN’T** find AsusDebugger icon in Launcher. Please get into it from "**Settings**" Application
+    1. In Launcher, you can find the Settings icon. Click to start Settings.
+    2. Click **"About tablet"** at the bottom of the preference list.
 
         ![AsusDebugger_1_1](https://user-images.githubusercontent.com/51226852/167129333-43183416-d02d-4d1b-9627-69ebe6b3c1bf.png)
 
-    2. Click **“Android Version”** preference.
+    3. Click the **“Android Version”** preference.
 
         ![AsusDebugger_1_2](https://user-images.githubusercontent.com/51226852/167129360-7f974e73-61fd-422f-8741-8dc08b70acb4.png)
 
-    3. Continuously click 10 times the preference of **“Build number”** and will get into AsusDebugger.
+    4. Continuously click the preference of **“Build number”** 10 times and will start open the AsusDebugger.
 
         <img width="574" alt="AsusDebugger_1_3" src="https://user-images.githubusercontent.com/51226852/167129504-b0bf6015-31df-40f5-a2e1-d5fe3cfd7146.png">
      
@@ -135,7 +136,7 @@ Support matrix:
         ![AsusDebugger_3](https://user-images.githubusercontent.com/89904531/154935572-dcd6e5b7-3929-488b-8596-057cef13313c.png)
 
 4. **Collecting Logs:**
-    1. When a bug is found, please press "COLLECT LOGS" button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
+    1. When a bug is found, please press **"COLLECT LOGS"** button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
 
         ![AsusDebugger_4-1](https://user-images.githubusercontent.com/89904531/154931539-bfff8a3e-9698-43cd-a676-820bf2aab29f.png)
 
@@ -148,13 +149,13 @@ Support matrix:
         ![AsusDebugger_4-3](https://user-images.githubusercontent.com/89904531/154931755-0cb7b045-3fc0-46bc-bf60-6ed2d3cf97f8.png)
 
 5. **Output Debugger files:**
-    1. After connecting device to computer, drag the status bar and press "USB drive". 
+    1. After connecting device to computer, drag the status bar and press **"USB connected"**. Then select **"File Transfer"**. 
 
-        <img width="807" alt="AsusDebugger_5" src="https://user-images.githubusercontent.com/89904531/154932340-0bfb5e83-4e0d-4566-90a7-0ec5f3a4c8ca.png">
+        ![AsusDebugger_5_1](https://user-images.githubusercontent.com/51226852/167595142-acef1d94-2b2c-4915-9b57-629acc95d6d7.png)
+        ![AsusDebugger_5_2](https://user-images.githubusercontent.com/51226852/167595190-393f7214-c28b-44db-95e7-238c61e5530c.png)
 
-    2. Log files in /sdcard/logs are logs for current capture session.
-    3. All collected logs go to /sdcard/Logs_collected/ directory
-    4. Copy collected log to USB drive
+    2. Log files in **/sdcard/logs** are logs for current capture session.
+    3. All collected logs go to **/sdcard/Logs_collected/** directory
 
 6. **Quickly enter AsusDebugger:**  
     In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking. 
@@ -162,21 +163,26 @@ Support matrix:
     ![AsusDebugger_6](https://user-images.githubusercontent.com/89904531/154932645-b0fe7346-64ac-4e04-ab48-4ba3a573343d.png)
 
 7. **Other function:**
-    1. Detect reboot: If you want to detect whether the device is rebooted, make sure "Detect reboot" toggle is checked.
+
+    1. **Detect reboot:**
+
+        If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
 
         ![AsusDebugger_7-1](https://user-images.githubusercontent.com/89904531/154932845-c50bd246-e170-40e3-abfe-f564ad025e7a.png)
 
         If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
 
-        ![AsusDebugger_7-2](https://user-images.githubusercontent.com/89904531/154932888-ca2c1145-1751-4583-b9d8-4d098f0f6008.png)
- 
-    2. Display usage: If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure "Display CPU/GPU/MEM usage and battery level" toggle is checked. A floating window displays information at right-bottom corner. 
+         ![AsusDebugger_7-2](https://user-images.githubusercontent.com/51226852/167600424-58c30578-25ce-4843-9e1d-2ef97bb224ba.png)
+
+    2. **Display usage:**
+
+        If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
 
         ![AsusDebugger_7-3](https://user-images.githubusercontent.com/89904531/154933295-58300366-5de4-4a38-8cc6-f8a6b1a0d243.png)
 
-        PS. GPU usage cannot be shown on Tinker Board.
+    3. **Ping test:**
 
-    3. Ping test: If you want to test the network connection, can use "Run PING test command" to run ping test
+        If you want to test the network connection, can use **"Run PING test command"** to run ping test
 
         ![AsusDebugger_7-4](https://user-images.githubusercontent.com/89904531/154933618-24980ffb-17f1-4b55-9c0f-12648e62b81d.png)
         ![AsusDebugger_7-5](https://user-images.githubusercontent.com/89904531/154933632-2af4eedf-7fab-4b32-b73f-70aa8c8abbde.png)
