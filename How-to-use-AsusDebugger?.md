@@ -1,4 +1,4 @@
-## How to use AsusDebugger? 
+## How to use ASUS Debugger? 
 
 Support matrix: 
 
