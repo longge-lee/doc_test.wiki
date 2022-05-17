@@ -1,10 +1,9 @@
 # Yocto 2.5 Kernel 4.14.98
 ## Flash Image
 ## Build image SOP
-
-# ASUS Yocto BSP build SOP
-1.	Create an Ubuntu machine environment (Using one of the following versions is recommended: 16.04/18.04/20.04.)
-2.	Download Yocto source code from github
+* **ASUS Yocto BSP build SOP**
+1. Create an Ubuntu machine environment (Using one of the following versions is recommended: 16.04/18.04/20.04.)
+2. Download Yocto source code from github
 ```
   $ git config --global user.name "Your Name"
   $ git config --global user.email "Your Email"
