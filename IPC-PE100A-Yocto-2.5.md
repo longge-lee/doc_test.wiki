@@ -5,16 +5,16 @@
 1. **Getting an image**
     1. Get Yocto-2.5 pre-release image from ASUS contact window
     2. Build an image from source code:
-        Please refer to [PE100A Yocto-2.5 BSP build SOP]{https://github.com/longge-lee/doc_test/wiki/IPC-PE100A-Yocto-2.5/_edit} for instructions  
+        Please refer to [PE100A Yocto-2.5 BSP build SOP](https://github.com) for instructions  
     * **Note:**
         * If you build from build.sh, then you can find bootloader, raw image, and flash boot in _Image-imx8mq-pe100a_DEBUG_ folder.
         * If you build from manual command, you can find image and tool in below folder:
             1. **Bootloader:**  
                 _build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-boot-imx8mq-pe100a-4G.bin-flash_evk_
             2. **Raw Image:**  
-                build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2
+                _build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2_
             3. **flash tool:**  
-                _sources/meta-asus-local/tools/flash_tool/*_
+                _sources/meta-asus-local/tools/flash_tool/*_  
                 Please copy all of them to another folder and rename
 
 
