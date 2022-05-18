@@ -39,13 +39,12 @@
 
         If you use Ubuntu and _flashall.sh_ to download image, your Ubuntu server may encounter this problem:
         ````
-        error while loading shared libraries: libssl.so.10: cannot open shared object file: No such file or directory
+        error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
-        * Solution: https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
+        * Solution:  
             1. Edit the source list ` sudo nano /etc/apt/sources.list ` to add the following line: ` deb http://security.ubuntu.com/ubuntu xenial-security main `
-            2. Then ` sudo apt update ` and ` sudo apt install libssl1.0.0 `.
-
-
+            2. Then ` sudo apt update ` and ` sudo apt install libssl1.0.0 `.  
+            https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
 
     5. The device will reboot to Yocto OS automatically once the process is completed.
 
