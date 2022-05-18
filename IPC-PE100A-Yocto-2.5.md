@@ -4,8 +4,10 @@
 
 1. **Getting an image**
     1. Get Yocto-2.5 pre-release image from ASUS contact window
+
     2. Build an image from source code:
         Please refer to [PE100A Yocto-2.5 BSP build SOP](https://github.com) for instructions  
+
     * **Note:**
         * If you build from build.sh, then you can find bootloader, raw image, and flash boot in _Image-imx8mq-pe100a_DEBUG_ folder.
         * If you build from manual command, you can find image and tool in below folder:
@@ -15,16 +17,47 @@
                 _build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2_
             3. **flash tool:**  
                 _sources/meta-asus-local/tools/flash_tool/*_  
-                Please copy all of them to another folder and rename
+                Please copy all of them to another folder and rename  
+&nbsp;
+
+2. **Flash image to eMMC**
+
+* **Case 1. Device without an OS image (Open Box)**  
+
+    Although PE100A is shipped without any OS by default, it enters into fastboot mode when it’s booted up.  
+        
+    **Flashing an image:**
+    1. Power the device with an adaptor.
+    2. The device will stay in fastboot mode as shown below.
+
+        ![image](https://user-images.githubusercontent.com/51226852/168949723-d7264773-9192-45dd-ac8a-89a8fb838c46.png)
+
+    3. Connect the device and host computer (PC or NB) with USB Type-C® cable.
+    4. Enter image folder and double click flashall.cmd (Windows) / flashall.sh (Linux) to start image flashing.
+
+        ![image](https://user-images.githubusercontent.com/51226852/168949848-7be2f879-31e5-481b-bf6a-936ccbe4a933.png)
+
+        If you use Ubuntu and _flashall.sh_ to download image, your Ubuntu server may encounter this problem:
+        ````
+        error while loading shared libraries: libssl.so.10: cannot open shared object file: No such file or directory
+        ````
+        * Solution: https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
+            1. Edit the source list ` sudo nano /etc/apt/sources.list ` to add the following line: ` deb http://security.ubuntu.com/ubuntu xenial-security main `
+            2. Then ` sudo apt update ` and ` sudo apt install libssl1.0.0 `.
 
 
-2. **Flash image to eMMC**  
-Case 1. Device without an OS image (Open Box)
 
-Case 2. Flash an image in fastboot mode
+    5. The device will reboot to Yocto OS automatically once the process is completed.
 
-Case 3. Flash an image in serial download mode (For unbricking)
+        ![image](https://user-images.githubusercontent.com/51226852/168949965-700591ba-ecc3-46a4-8c89-68becf71274e.png)
 
+
+
+* **Case 2. Flash an image in fastboot mode**
+
+* **Case 3. Flash an image in serial download mode (For unbricking)**
+
+&nbsp;
 
 ## Build image SOP
 * **ASUS Yocto BSP build SOP**
@@ -96,7 +129,7 @@ Case 3. Flash an image in serial download mode (For unbricking)
     ```
     $ build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/fsl-image-qt5-validation-imx-imx8mq-pe00a.sdcard.bz2
     ```
-
+&nbsp;
 
 ## DIO Sample Code
 ## COMPORT SWITCH
