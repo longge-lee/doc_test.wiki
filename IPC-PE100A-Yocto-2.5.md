@@ -50,6 +50,7 @@
 
         ![image](https://user-images.githubusercontent.com/51226852/168949965-700591ba-ecc3-46a4-8c89-68becf71274e.png)
 
+&nbsp;
 
 * **Case 2. Flash an image in fastboot mode**  
 
@@ -72,16 +73,56 @@
         
         If you use Ubuntu and flashall.sh to download image, your Ubuntu server may encounter this problem:
         ````
-        error while loading shared libraries: libssl.so.10: cannot open shared object file: No such file or directory
+        error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
         * Solution:
         1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line: `deb http://security.ubuntu.com/ubuntu xenial-security main`
         2. Then `sudo apt update` and `sudo apt install libssl1.0.0`.  
         https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory
 
+&nbsp;
 
+* **Case 3. Flash an image in serial download mode (For unbricking)**  
 
-* **Case 3. Flash an image in serial download mode (For unbricking)**
+    If device is in brick state or is with an empty eMMC, we can use “serial download mode” to flash an image.  
+
+    **Flash image**
+    1. Toggle boot_mode switch to “Serial downloader” + “eMMC boot ”
+
+        | DIP | 1 | 2 | 3 | 4 |
+        |:-:|:-:|:-:|:-:|:-:|
+        |ON/OFF| OFF | ON | OFF | ON |  
+
+        ![image](https://user-images.githubusercontent.com/51226852/169431952-1ecd617e-4290-4c1b-8a4d-f760022b52c5.png)
+
+        ![image](https://user-images.githubusercontent.com/51226852/169433229-fd52f609-a061-46ea-b8cf-31480793d0e7.png)
+
+    2. Power the device with an adapter.
+    3. Connect the device and host computer (PC or NB) with USB Type-C® cable
+    4. Enter image folder and double click **flashall.cmd** (Windows) / **flashall.sh** (Linux) to start image flashing.
+
+        ![image](https://user-images.githubusercontent.com/51226852/169433781-54ce9fc4-48ac-49ff-b1c8-1f8298f223f5.png)
+
+        If you use Ubuntu and flashall.sh to download image, your Ubuntu server may encounter this problem:
+        ````
+        error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
+        ````
+        * Solution:
+        1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line: `deb http://security.ubuntu.com/ubuntu xenial-security main`
+        2. Then `sudo apt` update and `sudo apt install libssl1.0.0`.  
+        https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
+
+    5. Remove the power adapter and toggle boot mode switch to “Internal boot” + “eMMC boot”
+
+        | DIP | 1 | 2 | 3 | 4 |
+        |:-:|:-:|:-:|:-:|:-:|
+        |ON/OFF| ON | OFF | OFF | ON | 
+
+        ![image](https://user-images.githubusercontent.com/51226852/169434458-456845f7-35a6-4e3d-8c2a-422bb95ec5c6.png)
+
+    6. The device will reboot to Debian OS automatically once the process is completed.
+
+        ![image](https://user-images.githubusercontent.com/51226852/169434518-14c102ba-20c0-4dd0-bc55-a97cc08685ae.png)
 
 &nbsp;
 
