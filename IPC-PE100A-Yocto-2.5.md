@@ -11,12 +11,18 @@
     * **Note:**
         * If you build from build.sh, then you can find bootloader, raw image, and flash boot in _Image-imx8mq-pe100a_DEBUG_ folder.
         * If you build from manual command, you can find image and tool in below folder:
-            1. **Bootloader:**  
-                `build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-boot-imx8mq-pe100a-4G.bin-flash_evk`
-            2. **Raw Image:**  
-                `build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2`
-            3. **flash tool:**  
-                `sources/meta-asus-local/tools/flash_tool/*`  
+            1. **Bootloader:**
+                ````
+                build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-boot-imx8mq-pe100a-4G.bin-flash_evk
+                ````
+            2. **Raw Image:**
+                ````
+                build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2
+                ````
+            3. **flash tool:**
+                ````
+                sources/meta-asus-local/tools/flash_tool/*
+                ````  
                 Please copy all of them to another folder and rename  
 &nbsp;
 
