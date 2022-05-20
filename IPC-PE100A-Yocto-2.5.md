@@ -33,7 +33,7 @@
         ![image](https://user-images.githubusercontent.com/51226852/168949723-d7264773-9192-45dd-ac8a-89a8fb838c46.png)
 
     3. Connect the device and host computer (PC or NB) with USB Type-C® cable.
-    4. Enter image folder and double click flashall.cmd (Windows) / flashall.sh (Linux) to start image flashing.
+    4. Enter image folder and double click **flashall.cmd** (Windows) / **flashall.sh** (Linux) to start image flashing.
 
         ![image](https://user-images.githubusercontent.com/51226852/168949848-7be2f879-31e5-481b-bf6a-936ccbe4a933.png)
 
@@ -51,8 +51,35 @@
         ![image](https://user-images.githubusercontent.com/51226852/168949965-700591ba-ecc3-46a4-8c89-68becf71274e.png)
 
 
+* **Case 2. Flash an image in fastboot mode**  
 
-* **Case 2. Flash an image in fastboot mode**
+    Use “reboot-bootloader” command to make device enter fastboot mode so then the OS image can be flashed directly.  
+
+    **Flashing an image:**
+    1. Power the device with an adaptor, and wait for the device to boot into Debian OS.
+    2. Open a terminal windows and enter **“reboot-bootloader”** command
+
+        ![image](https://user-images.githubusercontent.com/51226852/169430173-6d1690e0-c457-4cd3-8674-b179e56ff94b.png)
+
+    3. The device will stay in fastboot mode
+
+        ![image](https://user-images.githubusercontent.com/51226852/169430188-a0de5a62-8b6b-4dd2-9ff6-2a55a7de4a47.png)
+
+    4. Connect the device and host computer (PC or NB) with USB Type-C® cable.
+    5. Enter image folder and double click **flashall.cmd** (Windows) / **flashall.sh** (Linux) to start image flashing.
+
+        ![image](https://user-images.githubusercontent.com/51226852/169430234-17c17712-6600-41a7-b167-225bd1a7eaac.png)
+        
+        If you use Ubuntu and flashall.sh to download image, your Ubuntu server may encounter this problem:
+        ````
+        error while loading shared libraries: libssl.so.10: cannot open shared object file: No such file or directory
+        ````
+        * Solution:
+        1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line: `deb http://security.ubuntu.com/ubuntu xenial-security main`
+        2. Then `sudo apt update` and `sudo apt install libssl1.0.0`.  
+        https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory
+
+
 
 * **Case 3. Flash an image in serial download mode (For unbricking)**
 
