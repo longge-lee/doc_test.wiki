@@ -26,7 +26,7 @@
 
     Although PE100A is shipped without any OS by default, it enters into fastboot mode when it’s booted up.  
         
-    **Flashing an image:**
+    **Flash image:**
     1. Power the device with an adaptor.
     2. The device will stay in fastboot mode as shown below.
 
@@ -42,7 +42,10 @@
         error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
         * Solution:  
-            1. Edit the source list ` sudo nano /etc/apt/sources.list ` to add the following line: ` deb http://security.ubuntu.com/ubuntu xenial-security main `
+            1. Edit the source list ` sudo nano /etc/apt/sources.list ` to add the following line:
+                ````
+                deb http://security.ubuntu.com/ubuntu xenial-security main
+                ````
             2. Then ` sudo apt update ` and ` sudo apt install libssl1.0.0 `.  
             https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
 
@@ -56,7 +59,7 @@
 
     Use “reboot-bootloader” command to make device enter fastboot mode so then the OS image can be flashed directly.  
 
-    **Flashing an image:**
+    **Flash image:**
     1. Power the device with an adaptor, and wait for the device to boot into Debian OS.
     2. Open a terminal windows and enter **“reboot-bootloader”** command
 
@@ -76,9 +79,12 @@
         error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
         * Solution:
-        1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line: `deb http://security.ubuntu.com/ubuntu xenial-security main`
-        2. Then `sudo apt update` and `sudo apt install libssl1.0.0`.  
-        https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory
+            1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line:  
+                ````
+                deb http://security.ubuntu.com/ubuntu xenial-security main
+                ````
+            2. Then `sudo apt update` and `sudo apt install libssl1.0.0`.  
+            https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory
 
 &nbsp;
 
@@ -108,9 +114,12 @@
         error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
         * Solution:
-        1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line: `deb http://security.ubuntu.com/ubuntu xenial-security main`
-        2. Then `sudo apt` update and `sudo apt install libssl1.0.0`.  
-        https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
+            1. Edit the source list `sudo nano /etc/apt/sources.list` to add the following line:  
+                ````
+                deb http://security.ubuntu.com/ubuntu xenial-security main
+                ````
+            2. Then `sudo apt` update and `sudo apt install libssl1.0.0`.  
+            https://itectec.com/ubuntu/ubuntu-ubuntu-20-04-libssl-so-1-0-0-cannot-open-shared-object-file-no-such-file-or-directory/
 
     5. Remove the power adapter and toggle boot mode switch to “Internal boot” + “eMMC boot”
 
