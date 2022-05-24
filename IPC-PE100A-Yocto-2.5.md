@@ -146,7 +146,7 @@
 1. **Create an Ubuntu machine environment**  
     Using one of the following versions is recommended: 16.04/18.04/20.04
 
-2. **Download Yocto source code from github**
+2. **Download Yocto source code from github** (https://github.com/ASUS-IPC/manifest)
     ````
     $ git config --global user.name "Your Name"
     $ git config --global user.email "Your Email"
