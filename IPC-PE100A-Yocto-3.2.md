@@ -150,7 +150,12 @@
     ````
     $ git config --global user.name "Your Name"
     $ git config --global user.email "Your Email"
-    $ mkdir ~/bin (this step may not be needed if the bin folder already exists)
+    ````
+    this step may not be needed if the bin folder already exists
+    ````
+    $ mkdir ~/bin
+    ````
+    ````
     $ curl https://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
     $ chmod a+x ~/bin/repo
     $ export PATH=~/bin:$PATH
