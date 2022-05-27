@@ -69,7 +69,7 @@
     1. Power the device with an adaptor, and wait for the device to boot into Debian OS.
     2. Open a terminal windows and enter **“reboot-bootloader”** command
 
-        ![image](https://user-images.githubusercontent.com/51226852/169430173-6d1690e0-c457-4cd3-8674-b179e56ff94b.png)
+        ![image](https://user-images.githubusercontent.com/51226852/170662671-69bf0fce-c92c-46ae-86c3-5802f41a5666.png)
 
     3. The device will stay in fastboot mode
 
@@ -78,9 +78,7 @@
     4. Connect the device and host computer (PC or NB) with USB Type-C® cable.
     5. Enter image folder and double click **flashall.cmd** (Windows) / **flashall.sh** (Linux) to start image flashing.
 
-        ![image](https://user-images.githubusercontent.com/51226852/169430234-17c17712-6600-41a7-b167-225bd1a7eaac.png)
-        
-        If you use Ubuntu and flashall.sh to download image, your Ubuntu server may encounter this problem:
+         If you use Ubuntu and flashall.sh to download image, your Ubuntu server may encounter this problem:
         ````
         error while loading shared libraries: libssl.so.1.0.0: cannot open shared object file: No such file or directory
         ````
@@ -137,7 +135,7 @@
 
     6. The device will reboot to Debian OS automatically once the process is completed.
 
-        ![image](https://user-images.githubusercontent.com/51226852/169434518-14c102ba-20c0-4dd0-bc55-a97cc08685ae.png)
+        ![image](https://user-images.githubusercontent.com/51226852/170664633-6537441e-5431-451e-b02f-b00b61e5e9a2.png)        
 
 &nbsp;
 
