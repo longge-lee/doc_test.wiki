@@ -142,7 +142,7 @@
 
 
 ## Build image SOP
-* **ASUS Yocto BSP build SOP**
+* **ASUS Yocto-3.2 BSP build SOP**
 1. **Create an Ubuntu machine environment**  
     Using one of the following versions is recommended: 16.04/18.04/20.04
 
@@ -159,15 +159,15 @@
     $ curl https://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
     $ chmod a+x ~/bin/repo
     $ export PATH=~/bin:$PATH
-    $ mkdir ~/asus-yocto-sumo
-    $ cd ~/asus-yocto-sumo
+    $ mkdir ~/asus-yocto-3.2
+    $ cd ~/asus-yocto-3.2
     ````
     ````
     $ repo init -u https://github.com/ASUS-IPC/manifest.git -m $manifest_name
     ````
-    ex. for _asus-pe100a-4.14.98-1.0.15.xml_
+    ex. for _asus-pe100a-5.10.9-1.0.5.xml_
     ````
-    $ repo init -u https://github.com/ASUS-IPC/manifest.git -m asus-pe100a-4.14.98-1.0.15.xml
+    $ repo init -u https://github.com/ASUS-IPC/manifest.git -m asus-pe100a-5.10.9-1.0.5.xml
     $ repo sync -j4
     ````
 3. **Setup Docker**
@@ -198,23 +198,23 @@
 4. **Docker build:**
     * Go to to the directory where the downloaded the code base is located in, and execute the script. This will take a while as it installs the necessary packages on the host and builds the Docker image.
         ```
-        $ cd ~/asus-yocto-sumo
+        $ cd ~/asus-yocto-3.2
         $ ./docker_builder/docker-builder-run.sh
         ```
     * Once the step above is finished, you are in the shell of the newly started Docker container. You can issue the following command to build all the images for yocto. Below was sample command for ASUS PE100A, If you want to build image for other HW device, please change the MACHINE name (ex. imx8mq-pv100a for ASUS PV100A)  
-        For 4.14.98:
+       
         ```
-        $ DISTRO=fsl-imx-xwayland MACHINE=imx8mq-pe100a EULA=1 source fsl-setup-release.sh -b build_imx8mq-pe100a
-        $ bitbake fsl-image-qt5-validation-imx
+        $ DISTRO=fsl-imx-xwayland MACHINE=imx8mq-pe100a EULA=1 source imx-setup-release.sh -b build_imx8mq-pe100a
+        $ bitbake imx-image-full
         ```
 5. **After build successfully, you can find all image at below path**  
-    Bootloader Image for 4.14.98:
+    Bootloader Image:
     ```
-    $ build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-boot-imx8mq-pe100a-sd.bin
+    $ build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-boot-imx8mq-pe100a-4G.bin-flash_evk
     ```
-    Full Raw Image for 4.14.98:
+    Full Raw Image:
     ```
-    $ build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/fsl-image-qt5-validation-imx-imx8mq-pe00a.sdcard.bz2
+    $ build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-image-full-imx8mq-pe100a.wic.bz2
     ```
 &nbsp;
 
