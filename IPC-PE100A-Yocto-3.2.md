@@ -16,7 +16,7 @@
                 ````
             2. **Raw Image:**
                 ````
-                build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/ fsl-image-qt5-validation-imx-imx8mq-pe100a.sdcard.bz2
+                build_imx8mq-pe100a/tmp/deploy/images/imx8mq-pe100a/imx-image-full-imx8mq-pe100a.wic.bz2
                 ````
             3. **flash tool:**
                 ````
