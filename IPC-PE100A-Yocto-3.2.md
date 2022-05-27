@@ -2,10 +2,10 @@
 ## Flash Image
 * **ASUS PE100A Yocto-3.2 BSP flash image SOP**
 1. **Getting an image**
-    1. Get Yocto-2.5 pre-release image from ASUS contact window
+    1. Get Yocto-3.2 pre-release image from ASUS contact window
 
     2. Build an image from source code:
-        Please refer to [PE100A Yocto-2.5 BSP build SOP](https://github.com) for instructions  
+        Please refer to "PE100A Yocto-3.2 BSP build SOP" for instructions  
 
     * **Note:**
         * If you build from build.sh, then you can find bootloader, raw image, and flash boot in _Image-imx8mq-pe100a_DEBUG_ folder.
