@@ -142,7 +142,7 @@
 &nbsp;
 
 ## Build image SOP
-* **ASUS Yocto BSP build SOP**
+* **ASUS Yocto-2.5 BSP build SOP**
 1. **Create an Ubuntu machine environment**  
     Using one of the following versions is recommended: 16.04/18.04/20.04
 
