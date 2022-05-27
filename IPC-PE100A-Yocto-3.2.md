@@ -56,7 +56,8 @@
 
     5. The device will reboot to Yocto OS automatically once the process is completed.
 
-        ![image](https://user-images.githubusercontent.com/51226852/168949965-700591ba-ecc3-46a4-8c89-68becf71274e.png)
+        ![image](https://user-images.githubusercontent.com/51226852/170661995-ec4afdcf-700a-4886-acea-357f5c45ed59.png)
+
 
 &nbsp;
 
