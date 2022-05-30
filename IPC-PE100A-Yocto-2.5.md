@@ -1,4 +1,4 @@
-# Yocto 2.5 Kernel 4.14.98
+# PE100A Yocto 2.5 Kernel 4.14.98
 
 ## Flash Image
 * **ASUS PE100A Yocto-2.5 BSP flash image SOP**
