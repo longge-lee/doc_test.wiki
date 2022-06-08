@@ -32,7 +32,7 @@
 
     We use **Quectel-CM** to establish cellular data connection, and also provide additional tool to setup connection settings. With **AUTO_CONNECT** enabled, your device will execute **Quectel-CM** with the settings located at `/etc/lte/lte.conf` after device boot up.
 
-    Default settings:
+    **Default settings:**
 
     ```
     APN=internet
@@ -40,32 +40,29 @@
     AUTO_CONNECT=y
     ```
 
-* Setup APN:
+* **Setup APN:**
     ```
     lte.sh set-apn <apn>
     ```
-* Setup PIN lock:
+* **Setup PIN lock:**
     ```
     lte.sh set-pin <pin>
     ```
-* Setup Auto-Connect:
+* **Setup Auto-Connect:**
     ```
     lte.sh set-auto <y/n>
     ```
-* Reset settings to default:
+* **Reset settings to default:**
     ```
     lte.sh reset
     ```
-* Execute quectel-CM tool individually:
+* **Execute quectel-CM tool individually:**
     ```
     quectel-CM –s <apn> -p <pin>
     ```
 
 # LTE SOP - ModemManager
 
-
-
-# ASUS Connectivity Manager
 * **Please be noticed that this guide is only for version listed below:**
 
     | OS version      | PE100A  | PV100A |
@@ -77,21 +74,24 @@
 
     For modem manager usage and details, please visit https://www.freedesktop.org/wiki/Software/ModemManager/
 
-    Default settings:
+    **Default settings:**
+
     ```
     PIN=0000
     AUTO_CONNECT=y
     ```
-* Setup PIN lock:
+
+* **Setup PIN lock:**
     ```
     lte.sh set-pin <pin>
     ```
-* Setup Auto-Connect:
+* **Setup Auto-Connect:**
     ```
     lte.sh set-auto <y/n>
     ```
-* Reset settings to default:
+* **Reset settings to default:**
     ```
     lte.sh reset
     ```
 
+# ASUS Connectivity Manager
