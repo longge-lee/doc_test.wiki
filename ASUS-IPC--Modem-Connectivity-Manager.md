@@ -23,6 +23,11 @@ This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
     BUILD_ID="20210914081706"
     BUILD_VERSION="1.0.13_202109140813_UTC_DEBUG"
     ````
+## LTE SOP - Quectel-CM
+
+## LTE SOP - ModemManager
+
+## ASUS Connectivity Manager
 
 * **ASUS PE100A Yocto-2.5**
 
