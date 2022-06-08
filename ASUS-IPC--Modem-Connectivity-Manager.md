@@ -1,4 +1,7 @@
 # Modem Connectivity Manager
+## Version Table
+
+This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
 * **OS version table for modem connectivity manager tools:**  
 
