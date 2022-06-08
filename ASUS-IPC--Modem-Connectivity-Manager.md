@@ -30,7 +30,36 @@
     |Yocto-2.5 (sumo) | ver_no < 1.0.11 | ver_no < 0.0.21 | 
     |Yocto-3.2        | ver_no < 0.0.3  | ver_no = 0.0.1  |
 
+    We use **Quectel-CM** to establish cellular data connection, and also provide additional tool to setup connection settings. With **AUTO_CONNECT** enabled, your device will execute **Quectel-CM** with the settings located at `/etc/lte/lte.conf` after device boot up.
 
+    Default settings:
+
+    ```
+    APN=internet
+    PIN=0000
+    AUTO_CONNECT=y
+    ```
+
+* Setup APN:
+    ```
+    lte.sh set-apn <apn>
+    ```
+* Setup PIN lock:
+    ```
+    lte.sh set-pin <pin>
+    ```
+* Setup Auto-Connect:
+    ```
+    lte.sh set-auto <y/n>
+    ```
+* Reset settings to default:
+    ```
+    lte.sh reset
+    ```
+* Execute quectel-CM tool individually:
+    ```
+    quectel-CM –s <apn> -p <pin>
+    ```
 
 # LTE SOP - ModemManager
 
