@@ -22,7 +22,8 @@
     ````
 
 
-# LTE SOP - Quectel-CM
+# Quectel-CM
+* **LTE SOP for Quectel-CM**
 * **Please be noticed that this guide is only for version listed below:**
 
     | OS version      | PE100A  | PV100A |
@@ -61,8 +62,9 @@
     quectel-CM –s <apn> -p <pin>
     ```
 
-# LTE SOP - ModemManager
 
+# ModemManager
+* **LTE SOP for ModemManager**
 * **Please be noticed that this guide is only for version listed below:**
 
     | OS version      | PE100A  | PV100A |
@@ -94,10 +96,9 @@
     lte.sh reset
     ```
 
+
 # ASUS Connectivity Manager
-
 * **ASUS Connectivity Manager Command Line Interface User Manual**
-
 * **Introduction**
 
     ASUS Connectivity manager is a tool on user space that helps user to establish data connection through modem manager and network manager easily. It also provide features for auto reconnect on cellular network and failover with all network interfaces to ensure that device is always online.
@@ -108,8 +109,6 @@
     * Power and flight mode control on modem
     * Failover through different network interfaces
     * Auto connect to cellular network when available
-
-
 
 * **Usage**
 
