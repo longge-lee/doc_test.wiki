@@ -2,11 +2,11 @@
 
 * **OS version table for modem connectivity manager tools:**  
 
-    |Model-OS | PE100A Yocto 2.5(sumo) | PE100A Yocto 3.2 | PV100A Yocto 2.5(sumo) | PV100A Yocto 3.2 |
+    |Model-OS | PE100A- Yocto 2.5(sumo) | PE100A- Yocto 3.2 | PV100A- Yocto 2.5(sumo) | PV100A- Yocto 3.2 |
     |:-:|:-:|:-:|:-:|:-:|
-    |Quectel-CM   | ver < 1.0.11            | ver < 0.0.3 | ver < 0.0.21            | ver = 0.0.1 | 
-    |ModemManager | 1.0.11 <= ver <= 1.0.15 | --          | 0.0.21 <= ver <= 0.0.23 | --          |     
-    |ASUS-CM      | 1.0.15 < ver            | 0.0.3 < ver | 0.0.23 < ver            | 0.0.1 < ver | 
+    |Quectel-CM   | ver < 1.0.11            | ver < 0.0.3 | ver < 0.0.21            | ver = 0.0.1 |
+    |ModemManager | 1.0.11 <= ver <= 1.0.15 | --          | 0.0.21 <= ver <= 0.0.23 | --          |
+    |ASUS-CM      | 1.0.15 < ver            | 0.0.3 < ver | 0.0.23 < ver            | 0.0.1 < ver |
 
     You can check the current release version number by `cat /etc/os-release` and make sure that the SOP or document is correct for your OS version.
 
