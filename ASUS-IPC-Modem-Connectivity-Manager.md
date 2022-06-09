@@ -102,18 +102,41 @@
 
     ASUS Connectivity manager is a tool on user space that helps user to establish data connection through modem manager and network manager easily. It also provide features for auto reconnect on cellular network and failover with all network interfaces to ensure that device is always online.
 
+    **Supported functions:**
+    * Auto generate cellular network settings based on SIM card info
+    * Retrive register status, signal, cell location, SIM card info from modem
+    * Power and flight mode control on modem
+    * Failover through different network interfaces
+    * Auto connect to cellular network when available
+
+
+
 * **Usage**
 
     The basic ASUS Connectivity manager command pattarn is as followed:
     ```
-    asus_cmcli [COMMAND] [PARAMS]
+        asus_cmcli [COMMAND] [PARAMS]
     ```
     Which **COMMAND** means different function and **PARAMS** are depanded on what command needs.
 In addition to termainal, logs will also printed at /var/log/syslog while executing asus_cmcli.
 
-
-
 1. **Get modem info**
+    ```
+        asus_cmcli get_modems
+    ```
+    **Description**  
+    Get the information of modems. 
+ 
+    **Return**  
+    ```
+        sh-5.0# asus_cmcli get_modems
+        Index: 0
+        Path: /org/freedesktop/ModemManager1/Modem/0
+        Manufacturer: QUALCOMM INCORPORATED
+        Name: QUECTEL Mobile Broadband Module
+        Version: EC25JFAR06A05M4G
+    ```
+
 2. **Start network**
 3. **Stop network**
 4. **Power on**
