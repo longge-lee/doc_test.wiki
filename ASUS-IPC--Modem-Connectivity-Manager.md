@@ -95,3 +95,48 @@
     ```
 
 # ASUS Connectivity Manager
+
+* **ASUS Connectivity Manager Command Line Interface User Manual**
+
+* **Introduction**
+
+    ASUS Connectivity manager is a tool on user space that helps user to establish data connection through modem manager and network manager easily. It also provide features for auto reconnect on cellular network and failover with all network interfaces to ensure that device is always online.
+
+* **Usage**
+
+    The basic ASUS Connectivity manager command pattarn is as followed:
+    ```
+    asus_cmcli [COMMAND] [PARAMS]
+    ```
+    Which **COMMAND** means different function and **PARAMS** are depanded on what command needs.
+In addition to termainal, logs will also printed at /var/log/syslog while executing asus_cmcli.
+
+
+
+1. **Get modem info**
+2. **Start network**
+3. **Stop network**
+4. **Power on**
+5. **Power off**
+6. **Power cycle**
+7. **Keep alive**
+8. **Get status**
+9. **Get attached status**
+10. **Switch SIM**
+11. **Unlock SIM**
+12. **Flight mode**
+13. **Set APN**
+14. **Set user**
+15. **Set password**
+16. **Set IP Type**
+17. **Get profile**
+18. **Reset profile**
+19. **Switch carrier**
+20. **Check carrier**
+21. **Get ICCID**
+22. **Get IMSI**
+23. **Get signal strength**
+24. **Get advanced signal info**
+25. **Get cell location info**
+26. **Set failover**
+27. **Get failover status**
