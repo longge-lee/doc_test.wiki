@@ -123,6 +123,8 @@
     Which **COMMAND** means different function and **PARAMS** are depanded on what command needs.
 In addition to termainal, logs will also printed at /var/log/syslog while executing asus_cmcli.
 
+&nbsp;
+
 1. **Get modem info**
     ```
         asus_cmcli get_modems
@@ -139,6 +141,7 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
         Name: QUECTEL Mobile Broadband Module
         Version: EC25JFAR06A05M4G
     ```
+&nbsp;
 
 2. **Start network**
     ```
@@ -156,18 +159,22 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
         use connection settings with apn=internet, user=, password=
         connecting...
     ```
+&nbsp;
 
 3. **Stop network**
     ```
-        xxx
+        asus_cmcli stop
     ```
     **Description**  
-    xxx 
+    Stop the cellular network connectivity. 
  
     **Return**  
     ```
-        xxx
+        sh-5.0# asus_cmcli stop
+        disconnecting Cellular...
+        Connection 'Cellular' successfully deactivated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)
     ```
+&nbsp;
 
 4. **Power on**
     ```
@@ -180,6 +187,7 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     ```
         xxx
     ```
+&nbsp;
 
 5. **Power off**
     ```
@@ -192,26 +200,291 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     ```
         xxx
     ```
+&nbsp;
 
 6. **Power cycle**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 7. **Keep alive**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 8. **Get status**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 9. **Get attached status**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 10. **Switch SIM**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 11. **Unlock SIM**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 12. **Flight mode**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 13. **Set APN**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 14. **Set user**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 15. **Set password**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 16. **Set IP Type**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 17. **Get profile**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 18. **Reset profile**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 19. **Switch carrier**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 20. **Check carrier**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 21. **Get ICCID**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 22. **Get IMSI**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 23. **Get signal strength**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 24. **Get advanced signal info**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 25. **Get cell location info**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 26. **Set failover**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
 27. **Get failover status**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+&nbsp;
+
