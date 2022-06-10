@@ -125,14 +125,14 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
 
 &nbsp;
 
-## **1. Get modem info**
+## 1. Get modem info
 ```
     asus_cmcli get_modems
 ```
 **Description**  
-    Get the information of modems. 
- 
-**Return**  
+    Get the information of modems.
+
+**Return**
 ```
     sh-5.0# asus_cmcli get_modems
     Index: 0
@@ -141,350 +141,46 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     Name: QUECTEL Mobile Broadband Module
     Version: EC25JFAR06A05M4G
 ```
-&nbsp;
 
-2. **Start network**
-    ```
-        asus_cmcli start
-    ```
-    **Description**  
-    Start the cellular network connectivity. 
- 
-    **Return**  
-    ```
-        sh-5.0# asus_cmcli start
-        no previous settings, create new by sim's mcc mnc
-        modem detected
-        check profile with mcc=466 and mnc=92
-        use connection settings with apn=internet, user=, password=
-        connecting...
-    ```
-&nbsp;
+## 2. Start network
+```
+    asus_cmcli start
+```
+**Description**  
+    Start the cellular network connectivity.
 
-3. **Stop network**
-    ```
-        asus_cmcli stop
-    ```
-    **Description**  
-    Stop the cellular network connectivity. 
- 
-    **Return**  
-    ```
-        sh-5.0# asus_cmcli stop
-        disconnecting Cellular...
-        Connection 'Cellular' successfully deactivated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)
-    ```
-&nbsp;
+**Return**
+```
+    sh-5.0# asus_cmcli start
+    no previous settings, create new by sim's mcc mnc
+    modem detected
+    check profile with mcc=466 and mnc=92
+    use connection settings with apn=internet, user=, password=
+    connecting...
+```
 
-4. **Power on**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
+## 3. Stop network
+```
+    asus_cmcli stop
+```
+**Description**  
+    Stop the cellular network connectivity.
 
-5. **Power off**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
+**Return**
+```
+    sh-5.0# asus_cmcli stop
+    disconnecting Cellular...
+    Connection 'Cellular' successfully deactivated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)
+```
 
-6. **Power cycle**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
+## 4. Power on
+```
+    xx
+```
+**Description**  
+    xx
 
-7. **Keep alive**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-8. **Get status**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-9. **Get attached status**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-10. **Switch SIM**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-11. **Unlock SIM**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-12. **Flight mode**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-13. **Set APN**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-14. **Set user**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-15. **Set password**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-16. **Set IP Type**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-17. **Get profile**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-18. **Reset profile**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-19. **Switch carrier**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-20. **Check carrier**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-21. **Get ICCID**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-22. **Get IMSI**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-23. **Get signal strength**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-24. **Get advanced signal info**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-25. **Get cell location info**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-26. **Set failover**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
-27. **Get failover status**
-    ```
-        xxx
-    ```
-    **Description**  
-    xxx 
- 
-    **Return**  
-    ```
-        xxx
-    ```
-&nbsp;
-
+**Return**
+```
+    xx
+```
