@@ -125,22 +125,22 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
 
 &nbsp;
 
-1. **Get modem info**
-    ```
-        asus_cmcli get_modems
-    ```
-    **Description**  
+## **1. Get modem info**
+```
+    asus_cmcli get_modems
+```
+**Description**  
     Get the information of modems. 
  
-    **Return**  
-    ```
-        sh-5.0# asus_cmcli get_modems
-        Index: 0
-        Path: /org/freedesktop/ModemManager1/Modem/0
-        Manufacturer: QUALCOMM INCORPORATED
-        Name: QUECTEL Mobile Broadband Module
-        Version: EC25JFAR06A05M4G
-    ```
+**Return**  
+```
+    sh-5.0# asus_cmcli get_modems
+    Index: 0
+    Path: /org/freedesktop/ModemManager1/Modem/0
+    Manufacturer: QUALCOMM INCORPORATED
+    Name: QUECTEL Mobile Broadband Module
+    Version: EC25JFAR06A05M4G
+```
 &nbsp;
 
 2. **Start network**
