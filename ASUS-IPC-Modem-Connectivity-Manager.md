@@ -129,58 +129,116 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
 ```
     asus_cmcli get_modems
 ```
-**Description**  
+* **Description**  
     Get the information of modems.
 
-**Return**
-```
+* **Return**
+    ```
     sh-5.0# asus_cmcli get_modems
     Index: 0
     Path: /org/freedesktop/ModemManager1/Modem/0
     Manufacturer: QUALCOMM INCORPORATED
     Name: QUECTEL Mobile Broadband Module
     Version: EC25JFAR06A05M4G
-```
+    ```
 
 ## 2. Start network
 ```
     asus_cmcli start
 ```
-**Description**  
+* **Description**  
     Start the cellular network connectivity.
 
-**Return**
-```
+* **Return**
+    ```
     sh-5.0# asus_cmcli start
     no previous settings, create new by sim's mcc mnc
     modem detected
     check profile with mcc=466 and mnc=92
     use connection settings with apn=internet, user=, password=
     connecting...
-```
+    ```
 
 ## 3. Stop network
 ```
     asus_cmcli stop
 ```
-**Description**  
+* **Description**  
     Stop the cellular network connectivity.
 
-**Return**
-```
+* **Return**
+    ```
     sh-5.0# asus_cmcli stop
     disconnecting Cellular...
     Connection 'Cellular' successfully deactivated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)
-```
+    ```
 
 ## 4. Power on
 ```
-    xx
+    asus_cmcli power_on
 ```
-**Description**  
-    xx
+* **Description**  
+    Power on the modem.
 
-**Return**
+* **Return**
+    ```
+    sh-5.0# asus_cmcli power_on
+    modem power state is on
+    power already on
+
+    ```
+
+## 5. Power off
 ```
-    xx
+    asus_cmcli power_off
 ```
+* **Description**  
+    Power off the modem.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli power_off
+    modem power state is on
+    set modem power state off
+
+    ```
+
+## 6. Power cycle
+```
+    asus_cmcli power_cycle
+```
+* **Description**  
+    Power off and power on the modem.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli power_cycle
+    modem power state is on
+    set modem power state off
+    modem power state is off
+    reset modem to turn on
+    ```
+
+## 7. Keep alive
+```
+    asus_cmcli keepalive [PARAMS]
+```
+* **Description**  
+    Control the keep alive feature for connecting to cellular network automaticly.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |status|Show current status|
+    |start|Turn on the keep alive feature|
+    |stop|Turn off the keep alive feature|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli keepalive status
+    Keepalive status: on
+    sh-5.0# asus_cmcli keepalive stop
+    Disable keepalive service
+    sh-5.0# asus_cmcli keepalive start
+    Enable keepalive service
+    ```
