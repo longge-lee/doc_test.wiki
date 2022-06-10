@@ -242,3 +242,42 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     sh-5.0# asus_cmcli keepalive start
     Enable keepalive service
     ```
+
+## 8. Get status
+```
+    asus_cmcli status
+```
+* **Description**  
+    Get the status of the cellular network connection and the information of IP.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli status
+    Connected: yes
+    Interface: wwan0
+    Apn: internet
+    Roaming: allowed
+    IPv4 address: 10.44.15.29
+    IPv4 gateway: 10.44.15.30
+    IPv4 mtu: 1500
+    IPv4 dns: 168.95.1.1 / 168.95.192.1
+    IPv6 address: --
+    IPv6 gateway: --
+    IPv6 mtu: --
+    IPv6 dns: --
+    ```
+
+## 9. Get attached status
+```
+    asus_cmcli attach_status
+```
+* **Description**  
+    Get the attached status of the modem, including the state of the modem and the access technology that the modem use with, or connection status to carrier’s network.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli attach_status
+    Registration state: connected
+    Flight mode: off
+    Radio interface: lte
+    ```
