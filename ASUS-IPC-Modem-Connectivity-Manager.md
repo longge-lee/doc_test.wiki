@@ -141,9 +141,58 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     ```
 
 2. **Start network**
+    ```
+        asus_cmcli start
+    ```
+    **Description**  
+    Start the cellular network connectivity. 
+ 
+    **Return**  
+    ```
+        sh-5.0# asus_cmcli start
+        no previous settings, create new by sim's mcc mnc
+        modem detected
+        check profile with mcc=466 and mnc=92
+        use connection settings with apn=internet, user=, password=
+        connecting...
+    ```
+
 3. **Stop network**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+
 4. **Power on**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+
 5. **Power off**
+    ```
+        xxx
+    ```
+    **Description**  
+    xxx 
+ 
+    **Return**  
+    ```
+        xxx
+    ```
+
 6. **Power cycle**
 7. **Keep alive**
 8. **Get status**
