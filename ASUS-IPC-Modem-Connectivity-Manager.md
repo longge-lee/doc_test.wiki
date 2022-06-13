@@ -410,3 +410,35 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     sh-5.0# asus_cmcli set_ip_type ipv6
     modify connection settings with ip type=ipv6
     ```
+
+## 17. Get profile
+```
+    asus_cmcli get_profile
+```
+* **Description**  
+    Get the information of the profile.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli get_profile
+    Apn: this.is.apn
+    User: this.is.user
+    Password: this.is.password
+    Ipv4: disabled
+    Ipv6: auto
+    ```
+        
+## 18. Reset profile
+```
+    asus_cmcli reset_profile
+```
+* **Description**  
+    Reset the profile to default value, generated based on carrier’s MCCMNC.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli reset_profile
+    modem detected
+    check profile with mcc=466 and mnc=92
+    use connection settings with apn=internet, user=, password=
+    ```
