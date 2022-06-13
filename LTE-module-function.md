@@ -19,7 +19,7 @@
 
 * **For PV100A**  
 
-* To enable the wakeup function of your LTE module, click the weston-terminal icon in the upper left corner of your screen, and type the first command below when prompted: 
+    To enable the wakeup function of your LTE module, click the weston-terminal icon in the upper left corner of your screen, and type the first command below when prompted: 
 
     * **Enable wakeup function**
         ```
