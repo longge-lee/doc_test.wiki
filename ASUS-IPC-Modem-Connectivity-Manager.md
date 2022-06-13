@@ -281,3 +281,59 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     Flight mode: off
     Radio interface: lte
     ```
+## 10. Switch SIM
+```
+    asus_cmcli switch_sim [PARAMS]
+```
+* **Description**  
+    Switch the SIM slot, only available on the device with multiple SIM slots.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |Id|SIM slot Ids|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli switch_sim 1
+    set sim_id as 1
+    Completion code = 0x00
+    ```
+        
+## 11. Unlock SIM
+```
+    asus_cmcli unlock_pin [PARAMS]
+```
+* **Description**  
+    Unlock the SIM by PIN code.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |PinCode|SIM card’s PIN code|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli unlock_pin 0000
+    successfully sent PIN code to the SIM
+    ```
+
+## 12. Flight mode
+```
+    asus_cmcli set_flight_mode [PARAMS]
+```
+* **Description**  
+    Turm on or turn off the flight mode.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |on |Turm on the flight mode.|
+    |off|Turn off the flight mode.|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli set_flight_mode off
+    successfully enabled the modem
+    ```        
+
