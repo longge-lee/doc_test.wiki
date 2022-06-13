@@ -337,3 +337,76 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     successfully enabled the modem
     ```        
 
+## 13. Set APN
+```
+    asus_cmcli set_apn [PARAMS]
+```
+* **Description**  
+    Set APN to the profile.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |APN |Access Point Name for connecting to the carrier's cellular network. |
+    
+* **Return**
+    ```
+    sh-5.0# asus_cmcli set_apn internet
+    modify connection settings with apn=internet
+    ```
+        
+## 14. Set user
+```
+    asus_cmcli set_user [PARAMS]
+```
+* **Description**  
+    Set user name to the profile.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |User |User name for connecting to the carrier's cellular network. |
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli set_user myUser
+    modify connection settings with user=myUser
+    ```
+        
+## 15. Set password
+```
+    asus_cmcli set_password [PARAMS]
+```
+* **Description**  
+    Set password to the profile.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |Password |Password for connecting to the carrier's cellular network. |
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli set_password myPassword
+    modify connection settings with password=myPassword
+    ```
+        
+## 16. Set IP Type
+```
+    asus_cmcli set_ip_type [PARAMS]
+```
+* **Description**  
+    Set allowed IP type to the profile.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |ipv4  |Allowed IPv4 method type for connecting to the carrier's cellular network.|
+    |ipv6  |Allowed IPv6 method type for connecting to the carrier's cellular network.|
+    |ipv4v6|Allowed both IPv4 and IPv6 method type for connecting to the carrier's cellular network.|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli set_ip_type ipv6
+    modify connection settings with ip type=ipv6
+    ```
