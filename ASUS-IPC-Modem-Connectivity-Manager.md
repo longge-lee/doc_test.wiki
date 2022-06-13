@@ -442,3 +442,172 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     check profile with mcc=466 and mnc=92
     use connection settings with apn=internet, user=, password=
     ```
+
+## 19. Switch carrier
+```
+    asus_cmcli switch_carrier [PARAMS]
+```
+* **Description**  
+    Switch the register network with the input of the carrier’s MCCMNC.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |MCCMNC  |Carrier’s Mobile Country Code and Mobile Network Code.|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli switch_carrier 55123
+    disconnecting Cellular...
+    Connection 'Cellular' successfully deactivated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/1)
+    successfully registered the modem
+    ```
+
+## 20. Check carrier
+```
+    asus_cmcli check_carrier
+```
+* **Description**  
+    Get the information of the carrier including MCC, MNC, and the name of the carrier.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli check_carrier
+    MCC: 466
+    MNC: 92
+    Operator name: Chunghwa
+
+    ```
+        
+## 21. Get ICCID
+```
+    asus_cmcli iccid
+```
+* **Description**  
+    Get the Integrate Circuit Card Identity.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli iccid
+    Iccid: 89886920042034712146
+    ```
+        
+## 22. Get IMSI
+```
+    asus_cmcli imsi
+```
+* **Description**  
+    Get the International Mobile Subscriber Identity.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli imsi
+    Imsi: 466924203471214
+    ```
+        
+## 23. Get signal strength
+```
+    asus_cmcli signal
+```
+* **Description**  
+    Get the percentage of the signal strength.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli signal
+    Signal strength: 71%
+    ```
+        
+## 24. Get advanced signal info
+```
+    asus_cmcli signal_adv
+```
+* **Description**  
+    Get the signal strength of the different measurement.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli signal_adv
+    Evdo rssi: -- dBm
+    Evdo ecio: -- dBm
+    Evdo sinr: -- dB
+    Evdo io: -- dBm
+    Gsm rssi: -- dBm
+    Umts rssi: -- dBm
+    Umts rscp: -- dBm
+    Umts ecio: -- dBm
+    Lte rssi: -69.00 dBm
+    Lte rsrq: -9.00 dB
+    Lte rsrp: -95.00 dBm
+    Lte snr: 22.20 dB
+    ```
+        
+## 25. Get cell location info
+```
+    asus_cmcli location_info
+```
+* **Description**  
+    Get the information of the cell location.
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli location_info
+    Operator code: 466
+    Operator name: 92
+    Location area code: FFFE
+    Tracking area code: 2C24
+    Cell id: 03406935
+
+    ```
+        
+## 26. Set failover
+```
+    asus_cmcli failover set [PARAM1] [PARAM2]
+```
+* **Description**  
+    Set variables of the failover feature.
+
+* **Parameters**  
+    |Params1 |Param2       | Description                             |
+    |-|-|-|
+    |status  |on           | Turn on the failover service.           |
+    |status  |off          | Turn off the failover service.          |
+    |group   |InterfaceName| Set the priority interface of the group.|
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli failover set status on
+    sh-5.0# asus_cmcli failover set group wwan0 eth0 wlan0
+    sh-5.0# asus_cmcli failover show group
+    wwan0, eth0, wlan0
+    sh-5.0# asus_cmcli failover show status
+    on
+    ```
+        
+## 27. Get failover status
+```
+    asus_cmcli failover show [PARAMS]
+```
+* **Description**  
+    Get variables of the failover feature.
+
+* **Parameters**  
+    |Params|Description|
+    |-|-|
+    |status |Show the status of the failover feature, on or off.|
+    |group  |Show the interface priority of the group. |
+
+* **Return**
+    ```
+    sh-5.0# asus_cmcli failover show group
+    wwan0, eth0, wlan0
+    sh-5.0# asus_cmcli failover show status
+    on
+    ```
+
+
+
+
+
+
+
