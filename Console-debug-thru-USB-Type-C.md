@@ -1,4 +1,4 @@
-# How to use Android Debug Bridge (adb)
+# Console debug thru USB Type C
 
 * For PV100A
 
