@@ -2,6 +2,8 @@
 
 * For PV100A
 
+* How to use Android Debug Bridge (adb)
+
 1. Prepare an USB Type-C to Type-A cable.
 
 2. Connect your device with USB: Connect cable Type-C side to **PV100A** and Type-A side to PC.
