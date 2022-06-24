@@ -1,1 +1,0 @@
-#ASUS IoT OmniEdge API
