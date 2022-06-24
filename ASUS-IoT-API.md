@@ -1,5 +1,4 @@
-# ASUS IoT API
-## Tinker Board 2 and Tinker Board 2S
+# Tinker Board 2 and Tinker Board 2S
 
 [ASUS API Programming Guide](https://tinker-board.asus.com/images/doc/download/Asus_API_Programming_Guide_v1.00_20211008.pdf)
 
