@@ -8,7 +8,8 @@ Support matrix:
 | ASUS Debugger v.3.10 | - | ✓ | - |
 | ASUS Debugger v.3.11 | - | - | ✓ |
 
-### Android N-ASUSDebugger v3.03
+### Android N
+* **ASUS Debugger v3.03**
 * **For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0**  
 * **This instruction describes behaviors with the version AsusDebugger v3.03**  
 
