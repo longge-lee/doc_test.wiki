@@ -2,11 +2,11 @@
 
 * **OS version table for modem connectivity manager tools:**  
 
-    |Model-OS | PE100A Yocto 2.5 (sumo) | PE100A Yocto 3.2 | PV100A Yocto 2.5 (sumo) | PV100A Yocto 3.2 |
-    |:-:|:-:|:-:|:-:|:-:|
-    |Quectel-CM   | ver < 1.0.11            | ver < 0.0.3 | ver < 0.0.21            | ver = 0.0.1 |
-    |ModemManager | 1.0.11 <= ver <= 1.0.15 | --          | 0.0.21 <= ver <= 0.0.23 | --          |
-    |ASUS-CM      | 1.0.15 < ver            | 0.0.3 < ver | 0.0.23 < ver            | 0.0.1 < ver |
+    |Model-OS | PE100A - Yocto 2.5 (sumo) | PE100A - Yocto 3.2 | PV100A - Yocto 2.5 (sumo) |
+    |:-:|:-:|:-:|:-:|
+    |Quectel-CM   | ver < 1.0.11            | ver < 0.0.3 | ver < 0.0.21             |
+    |ModemManager | 1.0.11 <= ver <= 1.0.15 | --          | 0.0.21 <= ver <= 0.0.23  |
+    |ASUS-CM      | 1.0.15 < ver            | 0.0.3 < ver | 0.0.23 < ver             |
 
     * You can check the file name of release image to get the verion number:
         * **PE100A_YOCTO_1.0.13**_202109150127_UTC_RELEASE: **PE100A Yocto 2.5 (sumo)**, ver = **1.0.13**
@@ -27,13 +27,14 @@
 
 
 # Quectel-CM
+
 * **LTE SOP for Quectel-CM**
 * **Please be noticed that this guide is only for version listed below:**
 
     | OS version      | PE100A  | PV100A |
     |-|-|-|
     |Yocto 2.5 (sumo) | version < 1.0.11 | version < 0.0.21 | 
-    |Yocto 3.2        | version < 0.0.3  | version = 0.0.1  |
+    |Yocto 3.2        | version < 0.0.3  | --  |
 
     We use **Quectel-CM** to establish cellular data connection, and also provide additional tool to setup connection settings. With **AUTO_CONNECT** enabled, your device will execute **Quectel-CM** with the settings located at `/etc/lte/lte.conf` after device boot up.
 
@@ -68,6 +69,7 @@
 
 
 # ModemManager
+
 * **LTE SOP for ModemManager**
 * **Please be noticed that this guide is only for version listed below:**
 
@@ -102,7 +104,9 @@
 
 
 # ASUS Connectivity Manager
+
 * **ASUS Connectivity Manager Command Line Interface User Manual**
+
 * **Introduction**
 
     ASUS Connectivity manager is a tool on user space that helps user to establish data connection through modem manager and network manager easily. It also provide features for auto reconnect on cellular network and failover with all network interfaces to ensure that device is always online.
@@ -114,6 +118,8 @@
     * Failover through different network interfaces
     * Auto connect to cellular network when available
 
+
+
 * **Usage**
 
     The basic ASUS Connectivity manager command pattarn is as followed:
@@ -122,8 +128,6 @@
     ```
     Which **COMMAND** means different function and **PARAMS** are depanded on what command needs.
 In addition to termainal, logs will also printed at /var/log/syslog while executing asus_cmcli.
-
-&nbsp;
 
 ## 1. Get modem info
 ```
@@ -281,6 +285,7 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     Flight mode: off
     Radio interface: lte
     ```
+
 ## 10. Switch SIM
 ```
     asus_cmcli switch_sim [PARAMS]
@@ -427,7 +432,7 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     Ipv4: disabled
     Ipv6: auto
     ```
-        
+
 ## 18. Reset profile
 ```
     asus_cmcli reset_profile
@@ -605,9 +610,4 @@ In addition to termainal, logs will also printed at /var/log/syslog while execut
     on
     ```
 
-
-
-
-
-
-
+&nbsp;
