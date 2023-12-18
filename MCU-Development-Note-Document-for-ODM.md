@@ -29,25 +29,30 @@ MCU Development Note Document for ODM
 ### (2) All reset flow
 ### (3) Main flow
 ### (4) Self-calibration flow
-    3. Peripherals Initialization
-        (1) GPIOs
-            MCU_info
-            Sleep_pin
-        (2) UART, SPI, I2C, etc.
-    4. Communication Protocols
-        (1) USB, CAN, Ethernet (if applicable)
-        (2) Wireless Communication (Bluetooth, Wi-Fi)
-    5. Memory Management
-        (1) Flash Memory Handling
-        (2) RAM Usage Optimization
-    6. Power Management
-        (1) Low Power Modes
-            Energy mode 3
-            Backup mode
-        (2) Sleep and Wakeup Strategies
-            Normal-sleep/Deep sleep/DC-Off
-            Self-calibration appointment setting
-            GPIO/Burtc camparsion
+## 3. Peripherals Initialization
+### (1) GPIOs
+ * MCU_info
+ * Sleep_pin
+### (2) UART, SPI, I2C, etc.
+## 4. Communication Protocols
+### (1) USB, CAN, Ethernet (if applicable)
+### (2) Wireless Communication (Bluetooth, Wi-Fi)
+## 5. Memory Management
+### (1) Flash Memory Handling
+### (2) RAM Usage Optimization
+## 6. Power Management
+### (1) Low Power Modes
+ * Energy mode 3
+ * Backup mode
+### (2) Sleep and Wakeup Strategies
+ * Power saving mode
+ ** Normal-sleep
+ ** Deep-sleep
+ ** DC-Off
+ * Wakeup 
+ ** Self-calibration appointment setting
+ ** GPIO
+ ** Burtc camparsion
     7. Error Handling and Fault Tolerance
         (1) Exception Handling        
     8. Security Considerations
