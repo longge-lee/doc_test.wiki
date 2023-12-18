@@ -46,48 +46,48 @@ MCU Development Note Document for ODM
  * Backup mode
 ### (2) Sleep and Wakeup Strategies
  * Power saving mode
- ** Normal-sleep
- ** Deep-sleep
- ** DC-Off
+   * Normal-sleep
+   * Deep-sleep
+   * DC-Off
  * Wakeup 
- ** Self-calibration appointment setting
- ** GPIO
- ** Burtc camparsion
-    7. Error Handling and Fault Tolerance
-        (1) Exception Handling        
-    8. Security Considerations
-        (1) Encryption and Authentication
-        (2) Secure Boot (if applicable)
+   * Self-calibration appointment setting
+   * GPIO
+   * Burtc camparsion
+## 7. Error Handling and Fault Tolerance
+### (1) Exception Handling        
+## 8. Security Considerations
+### (1) Encryption and Authentication
+### (2) Secure Boot (if applicable)
 # IV. Integration and Testing
-    1. MCU and Hardware Integration
-        (1) Connection of MCU with Peripherals
-        (2) System Integration
-    2. Software Integration
-        (1) Firmware upgrade
-            USB flash drive:  
-            - Scaler bin file: MODELNAME.bin
-            - MCU bin file: MODELNAME_M.bin
-            - Text file: binfname.txt ( Text content should be MODELNAME_M.bin )
-            Example: Model Name PA32XXX
-            - PA32XXX.bin for Scaler
-            - PA32XXX_M.bin for MCU
-            - binfname.txt (Text content is PA32XXX_M.bin)
-            Press the two buttons simultaneously for 3 seconds
-        (2) Functional Testing
-            Input source:
-                Yes : auto or manual execution
-                No  : auto execution only
-            Power saving mode: 
-                Power saving - normal level
-                    MCU enter normal sleep mode
-                    MCU awake as the appointment time up
-                    MCU enter auto execution and start self-calibration
-                    MCU enter normal sleep mode again after all targets self-calibration accomplishedDC-off
-                Power saving - deep level
-                    MCU will enter DC-off after all targets self-calibration accomplishedDC-off
-                DC off :
-                    MCU will enter energy mode
-                    A
+## 1. MCU and Hardware Integration
+### (1) Connection of MCU with Peripherals
+### (2) System Integration
+## 2. Software Integration
+### (1) Firmware upgrade
+ * USB flash drive:  
+ * Scaler bin file: MODELNAME.bin
+ * MCU bin file: MODELNAME_M.bin
+ * Text file: binfname.txt ( Text content should be MODELNAME_M.bin )
+   Example: Model Name PA32XXX
+   * PA32XXX.bin for Scaler
+   * PA32XXX_M.bin for MCU
+   * binfname.txt (Text content is PA32XXX_M.bin)
+   * Press the two buttons simultaneously for 3 seconds
+### (2) Functional Testing
+   * Input source:
+     * Yes : auto or manual execution
+     * No  : auto execution only
+   * Power saving mode: 
+     1. Power saving - normal level
+       (1). MCU enter normal sleep mode
+       2. MCU awake as the appointment time up
+       3. MCU enter auto execution and start self-calibration
+       4. MCU enter normal sleep mode again after all targets self-calibration accomplished
+     * Power saving - deep level
+     * MCU will enter DC-off after all targets self-calibration accomplished
+       DC off :
+            MCU will enter energy mode
+       
                     Back to DC-off after all targets self-calibration accomplished
                AC off :
                 MCUwill enter backup mode 
