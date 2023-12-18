@@ -1,9 +1,9 @@
 MCU Development Note Document for ODM
 
 # I. Introduction
-## 1. Purpose of the Document
+  ## 1. Purpose of the Document
 提供 Display BU 內含 MCU 功能 (例如 self-calibration)各機種開發與測試過程, ODM 需瞭解與注意事項.
-## 2. Overview of MCU Development for ODM
+  ## 2. Overview of MCU Development for ODM
 ###     (1) MCU on color sensor module
 ###     (2) MCU on main board (CVD only)
    ## 3. Scope and Objectives
