@@ -19,7 +19,7 @@ MCU Development Note Document for ODM
 ### (2) Peripheral Connections
  * MCU firmware debug board cables and connectors.
 
-# III. Firmware/Software Development
+# III. Firmware Development
 ## 1. Development Environment Setup
  * IDE (Integrated Development Environment)
  * Compiler and Toolchain
