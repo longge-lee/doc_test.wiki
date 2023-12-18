@@ -25,10 +25,10 @@ MCU Development Note Document for ODM
  * Compiler and Toolchain
  * Debug board (only for CVD and ASUS developers)
 ## 2. Firmware Architecture
-        (1) Firmware upgrade flow
-        (2) All reset flow
-        (3) Main flow
-        (4) Self-calibration flow
+### (1) Firmware upgrade flow
+### (2) All reset flow
+### (3) Main flow
+### (4) Self-calibration flow
     3. Peripherals Initialization
         (1) GPIOs
             MCU_info
