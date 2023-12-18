@@ -2,27 +2,29 @@ MCU Development Note Document for ODM
 
 # I. Introduction
 ## 1. Purpose of the Document
-* 提供內含 MCU 功能 (例如 self-calibration) 之機種開發與測試過程中, ODM 需瞭解與注意事項.
+ * 提供內含 MCU 功能 (例如 self-calibration) 之機種開發與測試過程中, ODM 需瞭解與注意事項.
 ## 2. Overview of MCU Development for ODM
-* MCU on color sensor module
-* MCU on main board (CVD only)
+ * MCU on color sensor module
+ * MCU on main board (CVD only)
 ## 3. Scope and Objectives
-* 機種 (PA32DC / PA27DCE / PA27UCXR / PA24US / MH3281A / HA3281A...)
-* ASUS / CVD / ODM 三方訊息同步.
-* 縮短開發與測試時程,提升效率.
+ * 機種 (PA32DC / PA27DCE / PA27UCXR / PA24US / MH3281A / HA3281A...)
+ * ASUS / CVD / ODM 三方訊息同步.
+ * 縮短開發與測試時程,提升效率.
+
 # II. Hardware Development
 ## 1. Component Selection
 ### (1) Microcontroller
-    * CVD color sensor module with MCU
-    * MCU bootloader version should be B01T00 or later.
+ * CVD color sensor module with MCU
+ * MCU bootloader version should be B01T00 or later.
 ### (2) Peripheral Connections
-* MCU firmware debug board cables and connectors.
+ * MCU firmware debug board cables and connectors.
+
 # III. Firmware/Software Development
-    1. Development Environment Setup
-        (1) IDE (Integrated Development Environment)
-        (2) Compiler and Toolchain
-        (3) Debug board (only CVD and ASUS developers)
-    2. Firmware Architecture
+## 1. Development Environment Setup
+ * IDE (Integrated Development Environment)
+ * Compiler and Toolchain
+ * Debug board (only for CVD and ASUS developers)
+## 2. Firmware Architecture
         (1) Firmware upgrade flow
         (2) All reset flow
         (3) Main flow
