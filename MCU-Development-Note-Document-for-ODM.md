@@ -1,15 +1,15 @@
 MCU Development Note Document for ODM
 
 # I. Introduction
-  ## 1. Purpose of the Document
-提供 Display BU 內含 MCU 功能 (例如 self-calibration)各機種開發與測試過程, ODM 需瞭解與注意事項.
-  ## 2. Overview of MCU Development for ODM
-###     (1) MCU on color sensor module
-###     (2) MCU on main board (CVD only)
-   ## 3. Scope and Objectives
-    ### (1) 內建 MCU 機種 (PA32DC/PA27DCE/PA27UCXR/PA24US/MH3281A/HA3281A...)
-    ### (2) ASUS/CVD/ODM 三方訊息同步.
-    ### (3) 縮短開發與測試時程,提升效率.
+## 1. Purpose of the Document
+提供 Display BU 內含 MCU 功能 (例如 self-calibration) 各機種開發與測試過程, ODM 需瞭解與注意事項.
+## 2. Overview of MCU Development for ODM
+### (1) MCU on color sensor module
+### (2) MCU on main board (CVD only)
+## 3. Scope and Objectives
+### (1) 內建 MCU 機種 (PA32DC/PA27DCE/PA27UCXR/PA24US/MH3281A/HA3281A...)
+### (2) ASUS/CVD/ODM 三方訊息同步.
+### (3) 縮短開發與測試時程,提升效率.
 # II. Hardware Development
 ## 1. Component Selection
 ### (1) Microcontroller
