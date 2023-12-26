@@ -14,8 +14,7 @@ MCU Development Note Document for ODM
    * PA24US
    * MH3281A
    * HA3281A
- * ASUS / CVD / ODM 三方訊息同步.
- * 縮短開發與測試時程,提升效率.
+ * 確保 ASUS / CVD / ODM 訊息同步
 
 # II. Hardware Development
 ## 1. Component Selection
