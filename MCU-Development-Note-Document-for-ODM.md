@@ -7,7 +7,13 @@ MCU Development Note Document for ODM
  * MCU on color sensor module
  * MCU on main board (CVD model only)
 ## 3. Scope and Objectives
- * 機種 (PA32DC / PA27DCE / PA27UCXR / PA24US / MH3281A / HA3281A...)
+ * Model:
+   * PA32DC
+   * PA32UCXR
+   * PA27DCE 
+   * PA24US
+   * MH3281A
+   * HA3281A
  * ASUS / CVD / ODM 三方訊息同步.
  * 縮短開發與測試時程,提升效率.
 
